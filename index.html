@@ -736,7 +736,7 @@
                 </p>
 </div>
 <div class="grid grid-cols-1 xl:grid-cols-2 gap-16">
-<article class="bg-surface/70 border border-white/10 p-8 md:p-10">
+<!-- <article class="bg-surface/70 border border-white/10 p-8 md:p-10">
 <div class="flex items-center justify-between gap-4 mb-8">
 <div>
 <p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">01</p>
@@ -744,23 +744,69 @@
 </div>
 <span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">4 Frames</span>
 </div>
-<div class="grid grid-cols-2 gap-4 auto-rows-[180px] md:auto-rows-[220px]">
-<div class="col-span-2 relative overflow-hidden border border-primary-container/30">
+<div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[92px]">
+<div class="col-span-2 md:col-span-7 md:row-span-3 relative overflow-hidden border border-primary-container/30 rounded-[34px_10px_24px_10px]">
 <img alt="Designer houses placeholder 1" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 <div class="absolute inset-0 border-[10px] border-surface/60 pointer-events-none"></div>
 </div>
-<div class="relative overflow-hidden bg-surface-container-high clip-rhombus">
+<div class="md:col-span-5 md:row-span-2 relative overflow-hidden bg-surface-container-high rounded-[12px_34px_12px_34px]">
 <img alt="Designer houses placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
-<div class="relative overflow-hidden border-l-4 border-primary-container">
+<div class="md:col-span-3 md:row-span-2 relative overflow-hidden border-l-4 border-primary-container rounded-[28px_0_0_10px]">
 <img alt="Designer houses placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 <div class="absolute bottom-0 right-0 w-16 h-16 bg-primary-container/20"></div>
 </div>
-<div class="relative overflow-hidden border border-white/10 bg-surface-container-high">
+<div class="md:col-span-2 md:row-span-2 relative overflow-hidden border border-white/10 bg-surface-container-high rounded-full">
 <img alt="Designer houses placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 scale-105" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </div>
+</article> -->
+
+<article class="bg-surface/70 border border-white/10 p-8 md:p-10">
+  <div class="flex items-center justify-between gap-4 mb-8">
+    <div>
+      <p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">01</p>
+      <h3 class="text-white font-headline font-extrabold text-3xl md:text-4xl">Designer Houses</h3>
+    </div>
+    <span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">4 Frames</span>
+  </div>
+
+  <!-- FIXED GRID -->
+  <div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[140px] md:auto-rows-[100px]">
+
+    <!-- BIG IMAGE -->
+    <div class="col-span-2 md:col-span-7 md:row-span-4 relative overflow-hidden border border-primary-container/30 rounded-[34px_10px_24px_10px]">
+      <img alt="Designer houses 1"
+        class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
+        src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+      <div class="absolute inset-0 border-[10px] border-surface/60 pointer-events-none"></div>
+    </div>
+
+    <!-- TOP RIGHT -->
+    <div class="col-span-2 md:col-span-5 md:row-span-2 relative overflow-hidden bg-surface-container-high rounded-[12px_34px_12px_34px]">
+      <img alt="Designer houses 2"
+        class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
+        src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+    </div>
+
+    <!-- BOTTOM RIGHT LEFT -->
+    <div class="col-span-1 md:col-span-3 md:row-span-2 relative overflow-hidden border-l-4 border-primary-container rounded-[28px_0_0_10px]">
+      <img alt="Designer houses 3"
+        class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
+        src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+      <div class="absolute bottom-0 right-0 w-16 h-16 bg-primary-container/20"></div>
+    </div>
+
+    <!-- BOTTOM RIGHT RIGHT -->
+    <div class="col-span-1 md:col-span-2 md:row-span-2 relative overflow-hidden border border-white/10 bg-surface-container-high rounded-full">
+      <img alt="Designer houses 4"
+        class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 scale-105"
+        src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+    </div>
+
+  </div>
 </article>
+
 <article class="bg-primary-container p-8 md:p-10">
 <div class="flex items-center justify-between gap-4 mb-8">
 <div>
@@ -769,18 +815,18 @@
 </div>
 <span class="text-white/60 font-headline text-sm uppercase tracking-[0.25em]">4 Frames</span>
 </div>
-<div class="grid grid-cols-2 gap-5">
-<div class="relative p-3 border border-white/20 bg-black/10">
-<img alt="Office interior placeholder 1" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="grid grid-cols-2 md:grid-cols-12 gap-5 auto-rows-[120px] md:auto-rows-[86px]">
+<div class="relative p-3 border border-white/20 bg-black/10 col-span-2 md:col-span-7 md:row-span-3 rounded-[10px_28px_10px_28px]">
+<img alt="Office interior placeholder 1" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
-<div class="relative pt-8 pl-8 border-t border-l border-white/20">
-<img alt="Office interior placeholder 2" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="relative pt-8 pl-8 border-t border-l border-white/20 col-span-2 md:col-span-5 md:row-span-2 rounded-[0_36px_0_0]">
+<img alt="Office interior placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_28px_0_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
-<div class="relative overflow-hidden" style="clip-path: polygon(0 0, 100% 0, 100% 85%, 86% 100%, 0 100%);">
-<img alt="Office interior placeholder 3" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="relative overflow-hidden col-span-1 md:col-span-3 md:row-span-2" style="clip-path: polygon(0 0, 100% 0, 100% 85%, 86% 100%, 0 100%);">
+<img alt="Office interior placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
-<div class="relative overflow-hidden border-b-4 border-black/30">
-<img alt="Office interior placeholder 4" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="relative overflow-hidden border-b-4 border-black/30 col-span-1 md:col-span-2 md:row-span-2 rounded-full">
+<img alt="Office interior placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 <div class="absolute inset-y-0 left-0 w-2 bg-white/20"></div>
 </div>
 </div>
@@ -816,21 +862,33 @@
 <p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">04</p>
 <h3 class="text-white font-headline font-extrabold text-3xl md:text-4xl">Horticulture &amp; Landscaping</h3>
 </div>
-<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">4 Frames</span>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">8 Frames</span>
 </div>
-<div class="grid grid-cols-2 gap-4">
-<div class="col-span-2 relative overflow-hidden h-64 border-b-4 border-primary-container">
+<div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[110px] md:auto-rows-[88px]">
+<div class="col-span-2 md:col-span-6 md:row-span-3 relative overflow-hidden border-b-4 border-primary-container rounded-[34px_10px_10px_10px]">
 <img alt="Horticulture and landscaping placeholder 1" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 <div class="absolute top-4 left-4 px-3 py-1 bg-surface/80 text-white/70 text-xs uppercase tracking-[0.3em] font-headline">Outdoor Composition</div>
 </div>
-<div class="relative overflow-hidden h-52 rounded-[32px_0_32px_0] border border-white/10">
+<div class="relative overflow-hidden rounded-[32px_0_32px_0] border border-white/10 md:col-span-3 md:row-span-2">
 <img alt="Horticulture and landscaping placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
-<div class="relative overflow-hidden h-52 rounded-[0_32px_0_32px] border border-white/10">
+<div class="relative overflow-hidden rounded-[0_32px_0_32px] border border-white/10 md:col-span-3 md:row-span-2">
 <img alt="Horticulture and landscaping placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
-<div class="col-span-2 relative overflow-hidden h-44 bg-surface p-3 border border-primary-container/30">
+<div class="col-span-2 md:col-span-4 md:row-span-2 relative overflow-hidden bg-surface p-3 border border-primary-container/30 rounded-[12px_12px_28px_12px]">
 <img alt="Horticulture and landscaping placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="md:col-span-2 md:row-span-2 relative overflow-hidden rounded-full border border-white/10">
+<img alt="Horticulture and landscaping placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="md:col-span-3 md:row-span-2 relative overflow-hidden rounded-[0_26px_0_26px] border border-white/10">
+<img alt="Horticulture and landscaping placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="md:col-span-3 md:row-span-2 relative overflow-hidden border-t-4 border-primary-container rounded-[26px_0_0_0]">
+<img alt="Horticulture and landscaping placeholder 7" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="md:col-span-4 md:row-span-2 relative overflow-hidden border border-white/10 bg-surface-container-high p-2 rounded-[18px_36px_18px_10px]">
+<img alt="Horticulture and landscaping placeholder 8" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </div>
 </article>
@@ -841,26 +899,23 @@
 <p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">05</p>
 <h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">Sports Complex</h3>
 </div>
-<p class="text-white/60 font-body max-w-2xl">A broader gallery treatment for larger recreational developments with a denser six-frame composition.</p>
+<p class="text-white/60 font-body max-w-2xl">A broader gallery treatment for larger recreational developments with a denser five-frame composition.</p>
 </div>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[180px] md:auto-rows-[220px]">
-<div class="col-span-2 row-span-2 relative overflow-hidden border border-primary-container/30">
+<div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[92px]">
+<div class="col-span-2 md:col-span-6 md:row-span-4 relative overflow-hidden border border-primary-container/30 rounded-[30px_8px_8px_8px]">
 <img alt="Sports complex placeholder 1" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
-<div class="relative overflow-hidden bg-surface-container-high p-3">
+<div class="relative overflow-hidden bg-surface-container-high p-3 md:col-span-3 md:row-span-2 rounded-[12px_12px_30px_12px]">
 <img alt="Sports complex placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
-<div class="relative overflow-hidden rounded-full border border-white/10">
+<div class="relative overflow-hidden rounded-full border border-white/10 md:col-span-3 md:row-span-2">
 <img alt="Sports complex placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
-<div class="relative overflow-hidden" style="clip-path: polygon(12% 0, 100% 0, 88% 100%, 0 100%);">
+<div class="relative overflow-hidden md:col-span-3 md:row-span-2" style="clip-path: polygon(12% 0, 100% 0, 88% 100%, 0 100%);">
 <img alt="Sports complex placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
-<div class="relative overflow-hidden border-t-4 border-primary-container">
+<div class="relative overflow-hidden border-t-4 border-primary-container md:col-span-3 md:row-span-2 rounded-[24px_0_24px_0]">
 <img alt="Sports complex placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-</div>
-<div class="col-span-2 relative overflow-hidden rounded-[40px] border border-white/10">
-<img alt="Sports complex placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </div>
 </article>
@@ -923,13 +978,13 @@
 </div>
 <span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">6 Images</span>
 </div>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[170px] md:auto-rows-[220px]">
-<img alt="Designer House C Sector DHA 2 placeholder 1" class="col-span-2 row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Designer House C Sector DHA 2 placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[28px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Designer House C Sector DHA 2 placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Designer House C Sector DHA 2 placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Designer House C Sector DHA 2 placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface-container-high p-2" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Designer House C Sector DHA 2 placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[88px]">
+<img alt="Designer House C Sector DHA 2 placeholder 1" class="col-span-2 md:col-span-6 md:row-span-4 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30 rounded-[34px_10px_10px_10px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House C Sector DHA 2 placeholder 2" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[28px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House C Sector DHA 2 placeholder 3" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House C Sector DHA 2 placeholder 4" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container rounded-[0_22px_0_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House C Sector DHA 2 placeholder 5" class="md:col-span-4 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface-container-high p-2 rounded-[12px_12px_30px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House C Sector DHA 2 placeholder 6" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </article>
 <article class="border border-white/10 bg-surface-container-high p-8 md:p-10">
@@ -941,11 +996,11 @@
 </div>
 <span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">4 Images</span>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-<img alt="Designer House B Sector DHA 2 placeholder 1" class="md:row-span-2 w-full h-[260px] md:h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-l-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Designer House B Sector DHA 2 placeholder 2" class="w-full h-[260px] object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[36px_0_36px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Designer House B Sector DHA 2 placeholder 3" class="w-full h-[260px] object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-white/10 p-2 bg-surface" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Designer House B Sector DHA 2 placeholder 4" class="md:col-span-2 w-full h-[260px] object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(0 0, 100% 0, 100% 100%, 6% 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[86px]">
+<img alt="Designer House B Sector DHA 2 placeholder 1" class="col-span-2 md:col-span-5 md:row-span-4 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-l-4 border-primary-container rounded-[30px_0_0_10px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House B Sector DHA 2 placeholder 2" class="md:col-span-4 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[36px_0_36px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House B Sector DHA 2 placeholder 3" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-white/10 p-2 bg-surface rounded-[12px_28px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House B Sector DHA 2 placeholder 4" class="col-span-2 md:col-span-7 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_0_28px_12px]" style="clip-path: polygon(0 0, 100% 0, 100% 100%, 6% 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </article>
 <article class="border border-white/10 bg-surface p-8 md:p-10">
@@ -954,15 +1009,17 @@
 <p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">07.3</p>
 <h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">Overseas 3 Designer House</h3>
 </div>
-<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">6 Images</span>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">8 Images</span>
 </div>
-<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-<img alt="Overseas 3 Designer House placeholder 1" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-t-[48px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Overseas 3 Designer House placeholder 2" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Overseas 3 Designer House placeholder 3" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-white/10 p-3 bg-surface-container-high" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Overseas 3 Designer House placeholder 4" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-b-[48px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Overseas 3 Designer House placeholder 5" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(0 0, 86% 0, 100% 100%, 14% 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Overseas 3 Designer House placeholder 6" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[88px]">
+<img alt="Overseas 3 Designer House placeholder 1" class="col-span-2 md:col-span-6 md:row-span-4 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[40px_12px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 2" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container rounded-[0_28px_0_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 3" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-white/10 p-3 bg-surface-container-high rounded-[12px_28px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 4" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_0_0_42px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 5" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(0 0, 86% 0, 100% 100%, 14% 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 6" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 7" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[30px_0_30px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 8" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-t-4 border-primary-container rounded-[10px_10px_28px_10px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </article>
 <article class="border border-white/10 bg-surface-container-high p-8 md:p-10">
@@ -973,12 +1030,12 @@
 </div>
 <span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">5 Images</span>
 </div>
-<div class="grid grid-cols-2 md:grid-cols-6 gap-4 auto-rows-[180px]">
-<img alt="L Block placeholder 1" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="L Block placeholder 2" class="md:col-span-3 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[30px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="L Block placeholder 3" class="md:col-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface p-2" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="L Block placeholder 4" class="md:col-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="L Block placeholder 5" class="md:col-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-t-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[88px]">
+<img alt="L Block placeholder 1" class="col-span-2 md:col-span-6 md:row-span-4 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30 rounded-[30px_10px_10px_10px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="L Block placeholder 2" class="md:col-span-6 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[30px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="L Block placeholder 3" class="md:col-span-4 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface p-2 rounded-[12px_28px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="L Block placeholder 4" class="md:col-span-4 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="L Block placeholder 5" class="md:col-span-4 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-t-4 border-primary-container rounded-[0_0_28px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </article>
 <article class="border border-white/10 bg-surface p-8 md:p-10">
@@ -987,15 +1044,16 @@
 <p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">07.5</p>
 <h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">Gulberg Farmhouse</h3>
 </div>
-<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">6 Images</span>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">7 Images</span>
 </div>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[190px]">
-<img alt="Gulberg Farmhouse placeholder 1" class="col-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[48px_0_0_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Gulberg Farmhouse placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_48px_0_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Gulberg Farmhouse placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30 p-2 bg-surface-container-high" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Gulberg Farmhouse placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_0_0_48px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Gulberg Farmhouse placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_0_48px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Gulberg Farmhouse placeholder 6" class="col-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[90px]">
+<img alt="Gulberg Farmhouse placeholder 1" class="col-span-2 md:col-span-5 md:row-span-4 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[48px_0_0_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 2" class="md:col-span-4 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_48px_0_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 3" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30 p-2 bg-surface-container-high rounded-[12px_28px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 4" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_0_0_48px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 5" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_0_48px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 6" class="md:col-span-4 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container rounded-[10px_10px_30px_10px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 7" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </article>
 <article class="border border-white/10 bg-surface-container-high p-8 md:p-10">
@@ -1004,17 +1062,19 @@
 <p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">07.6</p>
 <h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">Bahria Enclave</h3>
 </div>
-<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">8 Images</span>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">10 Images</span>
 </div>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[170px] md:auto-rows-[210px]">
-<img alt="Bahria Enclave placeholder 1" class="col-span-2 row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Bahria Enclave placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[30px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Bahria Enclave placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Bahria Enclave placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface p-2 border border-white/10" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Bahria Enclave placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Bahria Enclave placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-t-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Bahria Enclave placeholder 7" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_36px_0_36px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Bahria Enclave placeholder 8" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[36px_0_36px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[84px]">
+<img alt="Bahria Enclave placeholder 1" class="col-span-2 md:col-span-5 md:row-span-5 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30 rounded-[30px_10px_10px_10px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 2" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[30px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 3" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 4" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface p-2 border border-white/10 rounded-[12px_24px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 5" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 6" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-t-4 border-primary-container rounded-[24px_0_24px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 7" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_36px_0_36px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 8" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[36px_0_36px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 9" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 10" class="md:col-span-5 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30 rounded-[10px_10px_30px_10px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </article>
 </div>
@@ -1185,15 +1245,15 @@
 </div>
 <p class="text-white/70 font-body text-lg leading-relaxed">Our Professional Interior Designers qualified from New Skills Acadmey Uk add vibrance and colours to your house. Chose from different interior designing styles like contemporary, modern, scandinivian, spanish or classical. Use warm or cool colour themes. Let our interiors team help you from planning till furnishing of your project.</p>
 </div>
-<div class="lg:col-span-8 grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[180px] md:auto-rows-[220px]">
-<img alt="Interiors 818 placeholder 1" class="col-span-2 row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Interiors 818 placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[26px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Interiors 818 placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Interiors 818 placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface-container-high p-2" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Interiors 818 placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Interiors 818 placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Interiors 818 placeholder 7" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_34px_0_34px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="Interiors 818 placeholder 8" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[34px_0_34px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="lg:col-span-8 grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[86px]">
+<img alt="Interiors 818 placeholder 1" class="col-span-2 md:col-span-6 md:row-span-4 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30 rounded-[34px_12px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 2" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[26px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 3" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 4" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface-container-high p-2 rounded-[12px_24px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 5" class="md:col-span-4 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container rounded-[10px_10px_30px_10px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 6" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 7" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_34px_0_34px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 8" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[34px_0_34px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </div>
 </div>
@@ -1208,19 +1268,19 @@
 </div>
 <p class="text-white/65 font-body text-lg max-w-2xl">A broader twelve-frame display for feature lighting, ambient layers, and statement fixtures aligned with contemporary interiors.</p>
 </div>
-<div class="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-6 gap-4 auto-rows-[170px] md:auto-rows-[210px]">
-<img alt="High End Lights placeholder 1" class="col-span-2 md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[28px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface p-2 border border-white/10" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_30px_0_30px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 7" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[30px_0_30px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 8" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 9" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[26px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 10" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface-container-high p-2" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 11" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
-<img alt="High End Lights placeholder 12" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-t-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[84px]">
+<img alt="High End Lights placeholder 1" class="col-span-2 md:col-span-5 md:row-span-5 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30 rounded-[34px_12px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 2" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 3" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[28px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 4" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface p-2 border border-white/10 rounded-[12px_22px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 5" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container rounded-[10px_10px_26px_10px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 6" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_30px_0_30px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 7" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[30px_0_30px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 8" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 9" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[26px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 10" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface-container-high p-2 rounded-[12px_28px_12px_12px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 11" class="md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 12" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-t-4 border-primary-container rounded-[0_0_26px_10px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
 </div>
 </div>
 </section>
