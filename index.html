@@ -1,0 +1,1265 @@
+<html class="dark" lang="en"><head></head><body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-white">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script defer="" src="./animations.js"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "secondary-fixed": "#e2e2e2",
+                    "surface-container-low": "#141c26",
+                    "on-tertiary-fixed": "#191c1e",
+                    "on-secondary-fixed-variant": "#454747",
+                    "on-secondary": "#2f3131",
+                    "secondary-container": "#454747",
+                    "on-background": "#dbe3f1",
+                    "tertiary-fixed-dim": "#c5c6ca",
+                    "tertiary-fixed": "#e1e2e6",
+                    "on-primary": "#68000a",
+                    "tertiary": "#c5c6ca",
+                    "inverse-primary": "#c0001b",
+                    "on-surface": "#dbe3f1",
+                    "on-tertiary-container": "#fffeff",
+                    "surface": "#0c141e",
+                    "surface-container": "#18202a",
+                    "primary-fixed-dim": "#ffb3ad",
+                    "inverse-on-surface": "#29313c",
+                    "outline-variant": "#5d3f3d",
+                    "tertiary-container": "#747679",
+                    "surface-tint": "#ffb3ad",
+                    "on-tertiary-fixed-variant": "#44474a",
+                    "error-container": "#93000a",
+                    "primary-container": "#e61d2b",
+                    "on-primary-fixed": "#410004",
+                    "surface-variant": "#2d3540",
+                    "secondary": "#c6c6c7",
+                    "surface-bright": "#323a45",
+                    "primary": "#ffb3ad",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "on-primary-container": "#fffdff",
+                    "outline": "#ae8884",
+                    "on-secondary-container": "#b4b5b5",
+                    "on-error-container": "#ffdad6",
+                    "on-primary-fixed-variant": "#930012",
+                    "surface-container-highest": "#2d3540",
+                    "on-surface-variant": "#e7bdb9",
+                    "primary-fixed": "#ffdad7",
+                    "inverse-surface": "#dbe3f1",
+                    "surface-container-lowest": "#070f18",
+                    "error": "#ffb4ab",
+                    "on-tertiary": "#2e3133",
+                    "background": "#0c141e",
+                    "surface-dim": "#0c141e",
+                    "surface-container-high": "#232b35",
+                    "on-error": "#690005"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .clip-geometric-v {
+            clip-path: polygon(100% 0, 0 0, 100% 50%, 0 100%, 100% 100%);
+        }
+        .clip-triangle-right {
+            clip-path: polygon(100% 0, 10% 50%, 100% 100%);
+        }
+        .vertical-text {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+        .clip-rhombus {
+            clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+        }
+        .clip-chevron-right {
+            clip-path: polygon(75% 0%, 100% 50%, 75% 100%, 0% 100%, 25% 50%, 0% 0%);
+        }
+        .clip-arrow-head {
+             clip-path: polygon(0% 0%, 70% 50%, 0% 100%, 30% 50%);
+        }
+        .clip-vision-a {
+            clip-path: polygon(50% 0%, 0% 100%, 35% 100%, 50% 65%, 65% 100%, 100% 100%);
+        }
+        .clip-bullet {
+            clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+        }
+        .clip-triangle-up {
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+        .clip-house {
+            clip-path: polygon(50% 0%, 0% 40%, 0% 100%, 100% 100%, 100% 40%);
+        }
+        .reveal-ready {
+            opacity: 0;
+            transform: translateY(32px) scale(0.98);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+            transition-delay: var(--reveal-delay, 0ms);
+        }
+        .reveal-ready.is-visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        .nav-scrolled {
+            background: rgba(12, 20, 30, 0.88);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 left-0 right-0 w-full z-50 px-6 md:px-12 py-5 transition-all duration-500" data-site-nav="">
+<div class="max-w-[1920px] mx-auto flex justify-between items-center gap-6">
+<div class="text-2xl font-bold tracking-tighter text-white font-headline">
+            High End Constructions
+        </div>
+<div class="hidden lg:flex items-center space-x-10">
+<div class="flex items-center space-x-7 font-headline tracking-tight text-sm uppercase">
+<a class="text-slate-300 hover:text-white transition-colors" data-nav-link="about-company" href="#about-company">About</a>
+<a class="text-slate-300 hover:text-white transition-colors" data-nav-link="services-offered" href="#services-offered">Services</a>
+<a class="text-slate-300 hover:text-white transition-colors" data-nav-link="projects-portfolio" href="#projects-portfolio">Projects</a>
+<a class="text-slate-300 hover:text-white transition-colors" data-nav-link="contact-us" href="#contact-us">Contact</a>
+<div class="relative group">
+<button class="text-slate-300 hover:text-white transition-colors flex items-center gap-2" type="button">
+<span>More</span>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<div class="absolute right-0 top-full pt-5 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+<div class="w-[420px] border border-white/10 bg-surface-container-low/95 backdrop-blur-xl p-6 shadow-2xl">
+<div class="grid grid-cols-2 gap-4 text-sm">
+<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="showcase-collections" href="#showcase-collections">Signature Spaces</a>
+<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="right-investments" href="#right-investments">Right Investments</a>
+<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="delivered-projects" href="#delivered-projects">Delivered Projects</a>
+<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="under-working-projects" href="#under-working-projects">Under Working</a>
+<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="in-house-services" href="#in-house-services">In House Services</a>
+<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="what-makes-us-different" href="#what-makes-us-different">What Makes Us Different</a>
+<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="other-companies" href="#other-companies">Interiors 818</a>
+<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="high-end-lights" href="#high-end-lights">High End Lights</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<button class="bg-primary-container text-on-primary-container px-8 py-3 font-headline font-bold hover:brightness-110 transition-all active:scale-95" onclick="location.href='#contact-us'">
+                Inquire
+            </button>
+</div>
+</div>
+</nav>
+<!-- Side Social Bar -->
+<!-- <aside class="fixed left-0 top-0 h-full flex flex-col items-center justify-between py-12 z-40 w-16 bg-[#0c141e]/60 backdrop-blur-xl border-r border-white/5">
+<div class="hidden">HEC</div>
+<div class="flex flex-col items-center space-y-12">
+<div class="text-white/40 rotate-180 [writing-mode:vertical-lr] font-headline text-[10px] uppercase tracking-[0.3em] cursor-pointer hover:text-white transition-colors">Instagram</div>
+<div class="text-[#E61D2B] font-headline text-[10px] uppercase tracking-[0.3em] cursor-pointer">LinkedIn</div>
+<div class="text-white/40 rotate-180 [writing-mode:vertical-lr] font-headline text-[10px] uppercase tracking-[0.3em] cursor-pointer hover:text-white transition-colors">Behance</div>
+</div>
+<div class="flex flex-col items-center space-y-4">
+<span class="material-symbols-outlined text-white/40 text-xl" data-icon="share">share</span>
+</div>
+</aside> -->
+<!-- Main Hero Section -->
+<main class="relative min-h-screen w-full flex items-center overflow-hidden" data-nav-section="hero" id="hero">
+<!-- URL Vertical Text -->
+<div class="absolute left-24 bottom-24 z-20 flex flex-col items-center">
+<div class="w-[1px] h-32 bg-white/20 mb-6"></div>
+<!-- <span class="vertical-text text-white/40 font-headline text-xs tracking-widest uppercase">www.highendconstructions.pk</span> -->
+</div>
+<!-- Hero Content -->
+<div class="container mx-auto px-12 md:px-32 relative z-10">
+<div class="max-w-4xl">
+<h1 class="text-white font-headline font-extrabold text-6xl md:text-9xl leading-none tracking-tighter mb-4">
+                    HIGH END<br/>CONSTRUCTIONS
+                </h1>
+<p class="text-primary font-headline text-xl md:text-2xl tracking-[0.2em] uppercase opacity-90 ml-2">
+                    A Premium Construction Company
+                </p>
+<!-- Geometric CTA Overlay -->
+<div class="mt-16 flex items-center space-x-8">
+<div class="w-16 h-1 bg-primary-container"></div>
+<button class="group flex items-center space-x-4" onclick="location.href='#projects-portfolio'">
+<span class="font-headline font-bold text-white tracking-widest text-sm group-hover:text-primary transition-colors">EXPLORE OUR PORTFOLIO</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Architectural Monolith Visual -->
+<div class="absolute right-0 top-0 h-full w-1/2 hidden md:block">
+<div class="absolute inset-0 z-0 bg-surface-container-low">
+<div class="absolute inset-0 clip-triangle-right overflow-hidden border-l-[20px] border-primary-container/20">
+<img alt="dramatic low-angle grayscale shot of a brutalist steel and glass skyscraper" class="w-full h-full object-cover grayscale brightness-50 contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+</div>
+</div>
+<div class="absolute inset-0 z-10 pointer-events-none">
+<div class="absolute inset-0 clip-geometric-v bg-primary-container/10"></div>
+<div class="absolute right-0 top-0 h-full w-[4px] bg-primary-container shadow-[0_0_40px_rgba(230,29,43,0.5)]"></div>
+<div class="absolute top-1/4 right-0 w-64 h-64 bg-primary-container clip-triangle-right opacity-20 -mr-32"></div>
+<div class="absolute bottom-1/4 right-0 w-96 h-96 bg-primary-container clip-triangle-right opacity-10 -mr-48"></div>
+</div>
+</div>
+<!-- Bottom Logo Cluster -->
+<!-- <div class="absolute left-32 bottom-12 z-20 flex items-end space-x-6">
+<div class="flex items-end -space-x-4">
+<div class="w-10 h-10 bg-[#E61D2B] clip-path-[polygon(50%_0%,0%_100%,100%_100%)]" style="clip-path: polygon(50% 0%, 0% 100%, 100% 100%);"></div>
+<div class="w-12 h-12 bg-black border border-white/20 clip-path-[polygon(50%_0%,0%_100%,100%_100%)] z-10" style="clip-path: polygon(50% 0%, 0% 100%, 100% 100%);"></div>
+<div class="w-10 h-10 bg-transparent border-2 border-white clip-path-[polygon(50%_0%,0%_100%,100%_100%)]" style="clip-path: polygon(50% 0%, 0% 100%, 100% 100%);"></div>
+</div> -->
+<!-- <div class="flex flex-col">
+<span class="bg-primary-container text-white text-[8px] px-2 py-0.5 font-bold tracking-widest uppercase inline-block w-fit">Interiors</span>
+<span class="text-white font-headline font-bold text-lg tracking-tight">HEC</span>
+</div> -->
+</div>
+</main>
+<!-- About the CEO Section -->
+<section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden min-h-screen flex items-center">
+<!-- Vertical URL & Line Motif from Reference -->
+<div class="absolute left-12 top-0 bottom-0 flex flex-col items-center">
+<div class="w-[1px] h-full bg-[#E61D2B]/30"></div>
+<div class="absolute top-1/2 -translate-y-1/2 left-0 w-full flex flex-col items-center gap-12">
+<!-- <span class="vertical-text text-white/40 font-headline text-[10px] tracking-widest uppercase">www.highendconstructions.pk</span> -->
+<!-- <span class="text-[#E61D2B] font-headline text-lg font-bold">02</span> -->
+</div>
+</div>
+<div class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center relative z-10">
+<!-- Left: Portrait Image -->
+<div class="relative group">
+<div class="absolute -inset-4 border border-[#E61D2B]/20 pointer-events-none transition-all group-hover:inset-0"></div>
+<div class="relative bg-surface p-4 shadow-2xl">
+<img alt="Portrait of Sheikh Mateen - Chief Executive" class="w-full h-auto grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0ugE35lQU69NiH-0mV--SA4L9RS6RkyUUGQ0V3c2nMIt0Zch8UrE8-2QvAdf9VPULi6gaN2_dAYxbR6JVE53LcW2f9mQYmrnJHxhYjmQZlusVg3tEY1QZ4eFkrpeLj4nsYnGnMxVlxKbmWTUvgpipZh1Ii72aVyJxHUBeEsvKhZ8Ewl0eaHM0W7_wD36IlUsiiei8mY8zAGBU5zUDJM0wYVmgswxBCMbg6-72zcRJs6ZzxbrqpfpJd8bdE7Js42Je9gcs5s2yR6gLw"/>
+</div>
+</div>
+<!-- Right: CEO Content -->
+<div class="flex flex-col space-y-8">
+<div class="flex flex-col space-y-4">
+<div class="w-16 h-12 bg-primary-container clip-rhombus"></div>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-6xl leading-tight">
+                        Chief Executive-<br/>
+<span class="text-primary-container">Sheikh Mateen</span>
+</h2>
+</div>
+<div class="space-y-6 text-white/80 font-body text-lg leading-relaxed max-w-xl">
+<p>
+                        The focus of our company is provision of all construction solutions from one platform ensuring the premium quality and the right pricing with innovative designs and contemporary architecture.
+                    </p>
+<p>
+                        16 projects in the first 2 years depicts the trust our clients are showing upon us enabling us to establish two more sister concerns i.e. <span class="text-white font-bold">Interiors 818</span> &amp; <span class="text-white font-bold">High End Lights</span>.
+                    </p>
+<p>
+                        We look forward to continue with the same passion and honesty and in particular cater the needs of our nonresident Pakistanis and build up the integrity and goodwill thus creating more employment opportunities and contributing in the economy of our country.
+                    </p>
+</div>
+<div class="pt-8">
+<div class="flex items-center space-x-6">
+<div class="h-[1px] w-12 bg-[#E61D2B]"></div>
+<span class="text-[#E61D2B] font-headline font-bold tracking-widest text-sm uppercase">Legacy of Excellence</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Background Decorative Element -->
+<div class="absolute bottom-0 right-0 opacity-[0.03] pointer-events-none select-none">
+<span class="text-[300px] font-headline font-black leading-none translate-y-1/2 inline-block">VISION</span>
+</div>
+</section>
+<!-- About Our Company Section -->
+<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden min-h-screen flex items-center" data-nav-section="about-company" id="about-company">
+<!-- Vertical URL & Line Motif -->
+<div class="absolute left-12 top-0 bottom-0 flex flex-col items-center">
+<div class="w-[1px] h-full bg-[#E61D2B]/30"></div>
+<div class="absolute top-1/2 -translate-y-1/2 left-0 w-full flex flex-col items-center gap-12">
+<!-- <span class="vertical-text text-white/40 font-headline text-[10px] tracking-widest uppercase">www.highendconstructions.pk</span> -->
+<span class="text-[#E61D2B] font-headline text-lg font-bold">03</span>
+</div>
+</div>
+<div class="container mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-center relative z-10">
+<!-- Left Content (7 columns) -->
+<div class="lg:col-span-7 flex flex-col space-y-10">
+<div class="flex flex-col space-y-6">
+<!-- Red House Icon -->
+<div class="relative w-16 h-16">
+<div class="absolute inset-0 bg-primary-container clip-triangle-right"></div>
+<div class="absolute inset-0 flex items-center justify-center translate-x-1">
+<span class="material-symbols-outlined text-white text-3xl font-bold" data-icon="home">home</span>
+</div>
+</div>
+<h2 class="text-white font-headline font-extrabold text-6xl md:text-8xl leading-none tracking-tighter">
+                        About Our<br/>Company
+                    </h2>
+</div>
+<div class="space-y-6 text-white/80 font-body text-lg leading-relaxed max-w-2xl">
+<p>
+                        High End Constructions started its journey in June 2020 with main focus on residential housing projects and has successfully done 16 projects in the first two years of establishment. The company strategized on two things, quality at the right pricing with complete transparency. We have come up with some state-of-the-art designs and comprehensive interior designing solutions. We have ensured the delivery of every construction related solution from this single platform thereby bringing convenience to our customers and have strived to go an extra mile for the satisfaction and convenience of our clients. The trust of our clients has help us to establish two more associate companies within first two years. Interiors 818- providing complete interior designing services and furnishing. High End lights- importing nordiac and contemporary lights for our projects and the market too.
+                    </p>
+</div>
+</div>
+<!-- Right Visual (5 columns) -->
+<div class="lg:col-span-5 relative h-[600px] w-full hidden lg:block">
+<!-- Main Architectural Image -->
+<div class="absolute inset-0 overflow-hidden">
+<img alt="Modern architectural building low angle shot" class="w-full h-full object-cover grayscale brightness-75 contrast-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+</div>
+<!-- Red Geometric Arrow Overlay -->
+<div class="absolute inset-0 z-10 pointer-events-none flex items-center justify-end overflow-hidden">
+<!-- Large Red Triangle/Arrow Shape mimicking IMAGE_3 -->
+<div class="w-full h-full bg-primary-container/20 backdrop-blur-sm clip-arrow-head -mr-32 translate-x-12"></div>
+<!-- Additional solid accents -->
+<div class="absolute bottom-1/4 right-0 w-48 h-48 bg-primary-container clip-triangle-right opacity-90 -mr-12"></div>
+</div>
+<!-- White accent line -->
+<div class="absolute top-0 right-1/4 w-[1px] h-32 bg-white/20 rotate-45 transform origin-top"></div>
+</div>
+</div>
+</section>
+<!-- Vision & Mission Section -->
+<section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden min-h-screen flex items-center">
+<!-- Vertical URL & Line Motif -->
+<div class="absolute right-12 top-0 bottom-0 flex flex-col items-center z-20">
+<div class="w-[1px] h-full bg-[#E61D2B]/30"></div>
+<div class="absolute top-1/2 -translate-y-1/2 right-0 w-full flex flex-col items-center gap-12">
+<!-- <span class="vertical-text text-white/40 font-headline text-[10px] tracking-widest uppercase">www.highendconstructions.pk</span> -->
+<span class="text-[#E61D2B] font-headline text-lg font-bold">04</span>
+</div>
+</div>
+<div class="container mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-center relative z-10">
+<!-- Left Side: Stylized 'A' Geometric Shape -->
+<div class="lg:col-span-5 relative h-[700px] w-full">
+<!-- Large stylized 'A' container -->
+<div class="absolute inset-0 clip-vision-a overflow-hidden">
+<!-- Grayscale architectural image -->
+<img alt="Worm's eye view of tall buildings in grayscale" class="w-full h-full object-cover grayscale brightness-75 contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+</div>
+<!-- Red Overlays matching style -->
+<div class="absolute inset-0 pointer-events-none">
+<!-- Top red triangle of the 'A' -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-[100%] h-[35%] bg-primary-container clip-path-[polygon(50%_0,0%_100%,100%_100%)] opacity-90" style="clip-path: polygon(50% 0, 0% 100%, 100% 100%);"></div>
+<!-- Lower right red geometric section -->
+<div class="absolute bottom-0 right-0 w-1/2 h-1/2 bg-primary-container/20 clip-triangle-right"></div>
+</div>
+</div>
+<!-- Right Side: Content -->
+<div class="lg:col-span-7 flex flex-col space-y-12 pl-0 lg:pl-12">
+<!-- Vision -->
+<div class="space-y-6">
+<h2 class="text-white font-headline font-extrabold text-7xl md:text-9xl leading-none tracking-tight">Vision</h2>
+<div class="flex items-start space-x-4">
+<div class="w-4 h-4 mt-2 bg-primary-container clip-bullet flex-shrink-0"></div>
+<p class="text-white/90 font-headline text-xl md:text-2xl font-medium max-w-2xl">
+                            To be the world's premier engineering, construction, and project management company
+                        </p>
+</div>
+</div>
+<!-- Mission -->
+<div class="space-y-6">
+<h2 class="text-white font-headline font-extrabold text-7xl md:text-9xl leading-none tracking-tight">Mission</h2>
+<div class="flex items-start space-x-4">
+<div class="w-4 h-4 mt-2 bg-primary-container clip-bullet flex-shrink-0"></div>
+<p class="text-white/80 font-body text-lg leading-relaxed max-w-3xl">
+                            Our Mission is to operate a profitable and sustainable construction company with fortitude and integrity. We will accomplish this through delivering high quality, on schedule, and cost-effective projects to the private sectors of Pakistan. We are a team of talented individuals dedicated to building strong relationships with our clients, vendors, and employees. We maintain an ethical approach to business with honesty, friendliness, and gratitude. We find strength in our positive approach and are passionate about those we work for. We have an outstanding approach towards our Non-Residential Pakistani's and want to serve this segment with utmost integrity and innovative solutions.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Company Organogram Section -->
+<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden" id="company-organogram">
+<div class="container mx-auto relative z-10">
+<div class="flex items-center space-x-6 mb-16">
+<div class="w-2 h-16 bg-primary-container"></div>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">
+                    Company Organogram
+                </h2>
+</div>
+<!-- Organogram Hierarchy -->
+<div class="flex flex-col items-center space-y-12">
+<!-- Level 1: Owner -->
+<div class="flex flex-col items-center">
+<div class="relative w-40 h-40 md:w-48 md:h-48 rounded-full border-4 border-primary-container p-1 shadow-[0_0_30px_rgba(230,29,43,0.3)] bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-white/20 text-7xl" data-icon="person">person</span>
+</div>
+<div class="mt-4 text-center">
+<p class="text-primary-container font-headline font-bold uppercase tracking-widest text-xs">Owner</p>
+<p class="text-white font-headline text-xl font-bold">Sheikh Mateen</p>
+</div>
+</div>
+<!-- Connector Line Down -->
+<div class="w-[2px] h-12 bg-primary-container/30"></div>
+<!-- Level 2: MDs -->
+<div class="relative flex justify-center w-full max-w-4xl">
+<!-- Horizontal Connector -->
+<div class="absolute top-0 left-1/4 right-1/4 h-[2px] bg-primary-container/30"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24 md:gap-48 w-full">
+<!-- MD 1 -->
+<div class="flex flex-col items-center relative">
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 w-[2px] h-12 bg-primary-container/30"></div>
+<div class="relative w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-primary-container/60 p-1 bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-white/20 text-6xl" data-icon="person">person</span>
+</div>
+<div class="mt-4 text-center">
+<p class="text-primary-container font-headline font-bold uppercase tracking-widest text-[10px]">Managing Director</p>
+<p class="text-white font-headline text-lg font-bold">Afshan Mateen</p>
+</div>
+</div>
+<!-- MD 2 -->
+<div class="flex flex-col items-center relative">
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 w-[2px] h-12 bg-primary-container/30"></div>
+<div class="relative w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-primary-container/60 p-1 bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-white/20 text-6xl" data-icon="person">person</span>
+</div>
+<div class="mt-4 text-center">
+<p class="text-primary-container font-headline font-bold uppercase tracking-widest text-[10px]">Managing Director</p>
+<p class="text-white font-headline text-lg font-bold">M. Usman Farooq Lodhi</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Level 3: Lower Staff (Grid) -->
+<div class="w-full pt-16 grid grid-cols-2 md:grid-cols-5 gap-8 items-start">
+<!-- Manager Operations -->
+<div class="flex flex-col items-center">
+<div class="w-28 h-28 md:w-32 md:h-32 rounded-full border-2 border-primary-container/40 bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-white/20 text-5xl" data-icon="person">person</span>
+</div>
+<div class="mt-3 text-center">
+<p class="text-primary font-headline text-xs uppercase font-bold tracking-tighter">Manager Operations</p>
+<p class="text-white font-headline text-base font-bold">Rana Arif</p>
+</div>
+</div>
+<!-- Contractor -->
+<div class="flex flex-col items-center">
+<div class="w-28 h-28 md:w-32 md:h-32 rounded-full border-2 border-primary-container/40 bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-white/20 text-5xl" data-icon="person">person</span>
+</div>
+<div class="mt-3 text-center">
+<p class="text-primary font-headline text-xs uppercase font-bold tracking-tighter">Contractor</p>
+<p class="text-white font-headline text-base font-bold">Saleem</p>
+</div>
+</div>
+<!-- Electrician -->
+<div class="flex flex-col items-center">
+<div class="w-28 h-28 md:w-32 md:h-32 rounded-full border-2 border-primary-container/40 bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-white/20 text-5xl" data-icon="person">person</span>
+</div>
+<div class="mt-3 text-center">
+<p class="text-primary font-headline text-xs uppercase font-bold tracking-tighter">Electrician</p>
+<p class="text-white font-headline text-base font-bold">Shahid</p>
+</div>
+</div>
+<!-- Plumber -->
+<div class="flex flex-col items-center">
+<div class="w-28 h-28 md:w-32 md:h-32 rounded-full border-2 border-primary-container/40 bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-white/20 text-5xl" data-icon="person">person</span>
+</div>
+<div class="mt-3 text-center">
+<p class="text-primary font-headline text-xs uppercase font-bold tracking-tighter">Plumber</p>
+<p class="text-white font-headline text-base font-bold">Liaquat</p>
+</div>
+</div>
+<!-- Office Assistant -->
+<div class="flex flex-col items-center col-span-2 md:col-span-1">
+<div class="w-28 h-28 md:w-32 md:h-32 rounded-full border-2 border-primary-container/40 bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-white/20 text-5xl" data-icon="person">person</span>
+</div>
+<div class="mt-3 text-center">
+<p class="text-primary font-headline text-xs uppercase font-bold tracking-tighter">Office Assistant</p>
+<p class="text-white font-headline text-base font-bold">M. Talha</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Background Decorative Motif -->
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-5 pointer-events-none">
+<div class="absolute inset-0 bg-primary-container clip-arrow-head"></div>
+</div>
+</section>
+<!-- Interior Designing Team Section -->
+<section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="services-offered" id="services-offered">
+<div class="container mx-auto relative z-10">
+<div class="flex flex-col mb-16">
+<div class="flex items-center space-x-4 mb-4">
+<div class="w-12 h-1 bg-primary-container"></div>
+<span class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs">Specialized Division</span>
+</div>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">
+                    Interior Designing <span class="text-primary-container">Team</span>
+</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+<!-- Team Member 1 -->
+<div class="flex flex-col items-center group">
+<div class="relative w-48 h-56 mb-6">
+<div class="absolute inset-0 bg-surface-container-high clip-triangle-up transition-transform duration-500 group-hover:scale-105"></div>
+<div class="absolute inset-0 flex items-center justify-center pb-4">
+<span class="material-symbols-outlined text-white/10 text-8xl" data-icon="person">person</span>
+</div>
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-4/5 h-[2px] bg-primary-container shadow-[0_0_15px_rgba(230,29,43,0.5)]"></div>
+</div>
+<div class="text-center">
+<h3 class="text-white font-headline font-bold text-xl mb-1">Ahmed Raza</h3>
+<p class="text-primary-container font-headline text-xs uppercase tracking-widest font-bold">Lead Interior Designer</p>
+</div>
+</div>
+<!-- Team Member 2 -->
+<div class="flex flex-col items-center group">
+<div class="relative w-48 h-56 mb-6">
+<div class="absolute inset-0 bg-surface-container-high clip-triangle-up transition-transform duration-500 group-hover:scale-105"></div>
+<div class="absolute inset-0 flex items-center justify-center pb-4">
+<span class="material-symbols-outlined text-white/10 text-8xl" data-icon="person">person</span>
+</div>
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-4/5 h-[2px] bg-primary-container shadow-[0_0_15px_rgba(230,29,43,0.5)]"></div>
+</div>
+<div class="text-center">
+<h3 class="text-white font-headline font-bold text-xl mb-1">Zoya Khan</h3>
+<p class="text-primary-container font-headline text-xs uppercase tracking-widest font-bold">Furniture Consultant</p>
+</div>
+</div>
+<!-- Team Member 3 -->
+<div class="flex flex-col items-center group">
+<div class="relative w-48 h-56 mb-6">
+<div class="absolute inset-0 bg-surface-container-high clip-triangle-up transition-transform duration-500 group-hover:scale-105"></div>
+<div class="absolute inset-0 flex items-center justify-center pb-4">
+<span class="material-symbols-outlined text-white/10 text-8xl" data-icon="person">person</span>
+</div>
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-4/5 h-[2px] bg-primary-container shadow-[0_0_15px_rgba(230,29,43,0.5)]"></div>
+</div>
+<div class="text-center">
+<h3 class="text-white font-headline font-bold text-xl mb-1">Bilal Sheikh</h3>
+<p class="text-primary-container font-headline text-xs uppercase tracking-widest font-bold">3D Visualizer</p>
+</div>
+</div>
+<!-- Team Member 4 -->
+<div class="flex flex-col items-center group">
+<div class="relative w-48 h-56 mb-6">
+<div class="absolute inset-0 bg-surface-container-high clip-triangle-up transition-transform duration-500 group-hover:scale-105"></div>
+<div class="absolute inset-0 flex items-center justify-center pb-4">
+<span class="material-symbols-outlined text-white/10 text-8xl" data-icon="person">person</span>
+</div>
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-4/5 h-[2px] bg-primary-container shadow-[0_0_15px_rgba(230,29,43,0.5)]"></div>
+</div>
+<div class="text-center">
+<h3 class="text-white font-headline font-bold text-xl mb-1">Fatima Noor</h3>
+<p class="text-primary-container font-headline text-xs uppercase tracking-widest font-bold">Lighting Specialist</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Operations Team Section -->
+<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden">
+<div class="container mx-auto relative z-10">
+<div class="flex flex-col items-end mb-16 text-right">
+<div class="flex items-center space-x-4 mb-4">
+<span class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs">Site Execution</span>
+<div class="w-12 h-1 bg-primary-container"></div>
+</div>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">
+                    Operations <span class="text-primary-container">Team</span>
+</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-16 justify-items-center">
+<!-- Ops Member 1 -->
+<div class="flex flex-col items-center group w-full max-w-xs">
+<div class="relative w-full aspect-square mb-8">
+<div class="absolute inset-0 bg-surface-container clip-path-[polygon(25%_0%,100%_0%,75%_100%,0%_100%)] overflow-hidden" style="clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);">
+<div class="w-full h-full flex items-center justify-center bg-white/5">
+<span class="material-symbols-outlined text-white/10 text-9xl" data-icon="person">person</span>
+</div>
+</div>
+<div class="absolute -bottom-2 -right-2 w-12 h-12 bg-primary-container clip-triangle-right"></div>
+</div>
+<div class="text-center">
+<h3 class="text-white font-headline font-bold text-2xl mb-1">M. Asif</h3>
+<p class="text-primary-container font-headline text-sm uppercase tracking-widest font-bold">Project Coordinator</p>
+</div>
+</div>
+<!-- Ops Member 2 -->
+<div class="flex flex-col items-center group w-full max-w-xs">
+<div class="relative w-full aspect-square mb-8">
+<div class="absolute inset-0 bg-surface-container clip-path-[polygon(25%_0%,100%_0%,75%_100%,0%_100%)] overflow-hidden" style="clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);">
+<div class="w-full h-full flex items-center justify-center bg-white/5">
+<span class="material-symbols-outlined text-white/10 text-9xl" data-icon="person">person</span>
+</div>
+</div>
+<div class="absolute -bottom-2 -right-2 w-12 h-12 bg-primary-container clip-triangle-right"></div>
+</div>
+<div class="text-center">
+<h3 class="text-white font-headline font-bold text-2xl mb-1">Sajid Ali</h3>
+<p class="text-primary-container font-headline text-sm uppercase tracking-widest font-bold">Senior Site Engineer</p>
+</div>
+</div>
+<!-- Ops Member 3 -->
+<div class="flex flex-col items-center group w-full max-w-xs">
+<div class="relative w-full aspect-square mb-8">
+<div class="absolute inset-0 bg-surface-container clip-path-[polygon(25%_0%,100%_0%,75%_100%,0%_100%)] overflow-hidden" style="clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);">
+<div class="w-full h-full flex items-center justify-center bg-white/5">
+<span class="material-symbols-outlined text-white/10 text-9xl" data-icon="person">person</span>
+</div>
+</div>
+<div class="absolute -bottom-2 -right-2 w-12 h-12 bg-primary-container clip-triangle-right"></div>
+</div>
+<div class="text-center">
+<h3 class="text-white font-headline font-bold text-2xl mb-1">Haris Mehmood</h3>
+<p class="text-primary-container font-headline text-sm uppercase tracking-widest font-bold">Procurement Manager</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative vision text repeat -->
+<div class="absolute -bottom-12 left-0 opacity-[0.02] pointer-events-none select-none">
+<span class="text-[200px] font-headline font-black leading-none inline-block">TEAMS</span>
+</div>
+</section>
+<!-- Services Offered Section -->
+<section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5">
+<div class="container mx-auto relative z-10">
+<div class="mb-16">
+<h2 class="text-white font-headline font-extrabold text-6xl md:text-8xl leading-none tracking-tighter">Services Offered</h2>
+<div class="w-24 h-1 bg-primary-container mt-4"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-8">
+<!-- Left: Propositions -->
+<div class="lg:col-span-7 bg-primary-container p-10 flex flex-col justify-center">
+<h3 class="text-white font-headline font-bold text-2xl mb-8 uppercase tracking-widest border-b border-white/20 pb-4">Key Propositions</h3>
+<ul class="space-y-3 text-white/90 font-body text-sm md:text-base list-none">
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> Map designing &amp; Structural drawings and 3D solutions</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> Complete Building Material Supply under one roof</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> State of the ART Finishing and Furnishing Solutions</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> Exquisite Interior Designing</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> In House Wood Works</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> In house Steel Works</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> In House UPVC / Aluminum Works</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> In House Paint Team</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> In House contemporary Ceiling Solutions</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> Water Features and Fountains</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> Exemplary Package for Overseas Pakistanis</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> Use of state of the art technological tools</li>
+<li class="flex items-start gap-3"><span class="mt-2 w-1.5 h-1.5 bg-white rounded-full flex-shrink-0"></span> Designer Houses</li>
+</ul>
+</div>
+<!-- Right: Ceiling Detail Grid -->
+<div class="lg:col-span-5 grid grid-cols-2 gap-4">
+<img alt="Intricate ceiling design 1" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+<img alt="Intricate ceiling design 2" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+<img alt="Ceiling lighting overview" class="col-span-2 w-full h-64 object-cover grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+</div>
+</div>
+<!-- Bottom Image Grid -->
+<div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+<img alt="Construction site progress" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+<img alt="Bricks material" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+<img alt="Modern kitchen interior" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+<img alt="Excavation site" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+<img alt="Lighting detail" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkUamtu9koKWfEYyqF2FwDSJCG33eCVRfPtSWLg4KXj2FUv26wk-KWzXMG6fc_bGDubUb5NMZTZ4xppcqJRlui-TWNbu7MTaNj_eU-j7RSW8tnxWZehiSBdH0id7y7N0IIJ25dFR4GGYNW92fs2JdIVfXnM04YLR212mMv7v58CxMD9cbkPdLEe5EaUvQLwCQygx8_GjuFZueHDdvZeQvp1THNC1SZGWcAQAr5aRLZMTyJuIHji_oIb0KE0BeisMqtVOBlzmVrzNOO"/>
+</div>
+</div>
+</section>
+<!-- Overseas Package Section -->
+<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" id="overseas-package">
+<div class="container mx-auto relative z-10">
+<div class="mb-16">
+<h2 class="text-white font-headline font-extrabold text-6xl md:text-8xl leading-none tracking-tighter">Overseas Package</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left: Text Containers -->
+<div class="lg:col-span-7 flex flex-col space-y-6">
+<!-- First Red Container -->
+<div class="bg-primary-container p-8 shadow-2xl">
+<ul class="space-y-3 text-white font-body text-base list-disc pl-5">
+<li>Plot purchase for you in the area of your choice in your name.</li>
+<li>In-house architect for map designs and structural designs who will be liaising with you online.</li>
+<li>The complete quality construction of the house as per your requirement.</li>
+<li>All types of building material supply at discounted rates.</li>
+<li>Exquisite Interior Designing.</li>
+<li>American Kitchens and wardrobes at the best prices.</li>
+<li>Economical and Efficient Chiller installation.</li>
+<li>European Style Central Heating</li>
+<li>Quality steel availability at distributors rate from the renowned steel mills of Islamabad</li>
+</ul>
+</div>
+<!-- Second Red Container -->
+<div class="bg-primary-container p-8 shadow-2xl">
+<ul class="space-y-3 text-white font-body text-base list-disc pl-5">
+<li>Maintenance of property even after the completion.</li>
+<li>Full furnishing of the house as per your demand and choice from renowned branded products.</li>
+<li>CCTV Cameras installation with access granted to you right from the construction start.</li>
+<li>Every construction purchase will be recorded and verifiable by you.</li>
+<li>Time-bound completion of projects. (Average time for 10 marla house 8-10 months 1 Kanal house 12-14 months)</li>
+<li>Renting out of the property as per your demand.</li>
+</ul>
+</div>
+</div>
+<!-- Right: Network Graphic -->
+<div class="lg:col-span-5 relative">
+<div class="relative w-full aspect-square md:aspect-auto md:h-[600px] overflow-hidden">
+<img alt="Global network connection visual" class="w-full h-full object-cover grayscale brightness-90 contrast-125" src="https://lh3.googleusercontent.com/aida/ADBb0uihqCZPjEgaLil3glKw9HZQvEuo4LyezQYRImjphWedNSuuLQPHvdHGledrjuOkHqM17k6N2S2MdO-bDpzORIY77CvXyQgLrftG75OJ0aMJw4Lvj9-_emJr-j8RWxx9-gA7AGkt5hMLyx1OWw_J27qtGJx5WRFXGq6ux-JsSKIYXcy9qX05hpTXVbRdXA7xG7e62HzwYWGE2dG7sbblJ8rMp2Bvt0uezCsZrmC4YKZ6QXK0FCo44ebjeyGFaerVYqOyi7X73Fkq66M"/>
+<!-- Decorative overlay for extra depth -->
+<div class="absolute inset-0 bg-gradient-to-l from-surface via-transparent to-transparent opacity-50"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Showcase Collections Section -->
+<section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="showcase-collections" id="showcase-collections">
+<div class="container mx-auto relative z-10 space-y-24">
+<div class="max-w-3xl">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-14 h-[2px] bg-primary-container"></div>
+<span class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs">Expanded Visual Portfolio</span>
+</div>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">Signature Spaces</h2>
+<p class="mt-6 text-white/70 font-body text-lg leading-relaxed max-w-2xl">
+                    A curated preview of our residential, interior, recreational, and landscape-focused design language.
+                </p>
+</div>
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-16">
+<article class="bg-surface/70 border border-white/10 p-8 md:p-10">
+<div class="flex items-center justify-between gap-4 mb-8">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">01</p>
+<h3 class="text-white font-headline font-extrabold text-3xl md:text-4xl">Designer Houses</h3>
+</div>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">4 Frames</span>
+</div>
+<div class="grid grid-cols-2 gap-4 auto-rows-[180px] md:auto-rows-[220px]">
+<div class="col-span-2 relative overflow-hidden border border-primary-container/30">
+<img alt="Designer houses placeholder 1" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="absolute inset-0 border-[10px] border-surface/60 pointer-events-none"></div>
+</div>
+<div class="relative overflow-hidden bg-surface-container-high clip-rhombus">
+<img alt="Designer houses placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative overflow-hidden border-l-4 border-primary-container">
+<img alt="Designer houses placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="absolute bottom-0 right-0 w-16 h-16 bg-primary-container/20"></div>
+</div>
+<div class="relative overflow-hidden border border-white/10 bg-surface-container-high">
+<img alt="Designer houses placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 scale-105" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</div>
+</article>
+<article class="bg-primary-container p-8 md:p-10">
+<div class="flex items-center justify-between gap-4 mb-8">
+<div>
+<p class="text-white/70 font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">02</p>
+<h3 class="text-white font-headline font-extrabold text-3xl md:text-4xl">Office Interior</h3>
+</div>
+<span class="text-white/60 font-headline text-sm uppercase tracking-[0.25em]">4 Frames</span>
+</div>
+<div class="grid grid-cols-2 gap-5">
+<div class="relative p-3 border border-white/20 bg-black/10">
+<img alt="Office interior placeholder 1" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative pt-8 pl-8 border-t border-l border-white/20">
+<img alt="Office interior placeholder 2" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative overflow-hidden" style="clip-path: polygon(0 0, 100% 0, 100% 85%, 86% 100%, 0 100%);">
+<img alt="Office interior placeholder 3" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative overflow-hidden border-b-4 border-black/30">
+<img alt="Office interior placeholder 4" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="absolute inset-y-0 left-0 w-2 bg-white/20"></div>
+</div>
+</div>
+</article>
+<article class="bg-surface border border-white/10 p-8 md:p-10">
+<div class="flex items-center justify-between gap-4 mb-8">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">03</p>
+<h3 class="text-white font-headline font-extrabold text-3xl md:text-4xl">Swimming Pool and Bath</h3>
+</div>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">4 Frames</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:min-h-[460px] md:items-stretch">
+<div class="md:col-span-7 relative overflow-hidden rounded-[28px] border border-primary-container/20 md:h-[460px]">
+<img alt="Swimming pool and bath placeholder 1" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="md:col-span-5 grid grid-rows-3 gap-4 md:h-[460px]">
+<div class="relative overflow-hidden rounded-t-[40px] border border-white/10">
+<img alt="Swimming pool and bath placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative overflow-hidden rounded-b-[40px] border border-white/10">
+<img alt="Swimming pool and bath placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative overflow-hidden border border-primary-container/30 bg-surface-container-high p-3">
+<img alt="Swimming pool and bath placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</div>
+</div>
+</article>
+<article class="bg-surface-container-high border border-white/10 p-8 md:p-10">
+<div class="flex items-center justify-between gap-4 mb-8">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">04</p>
+<h3 class="text-white font-headline font-extrabold text-3xl md:text-4xl">Horticulture &amp; Landscaping</h3>
+</div>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">4 Frames</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2 relative overflow-hidden h-64 border-b-4 border-primary-container">
+<img alt="Horticulture and landscaping placeholder 1" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="absolute top-4 left-4 px-3 py-1 bg-surface/80 text-white/70 text-xs uppercase tracking-[0.3em] font-headline">Outdoor Composition</div>
+</div>
+<div class="relative overflow-hidden h-52 rounded-[32px_0_32px_0] border border-white/10">
+<img alt="Horticulture and landscaping placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative overflow-hidden h-52 rounded-[0_32px_0_32px] border border-white/10">
+<img alt="Horticulture and landscaping placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="col-span-2 relative overflow-hidden h-44 bg-surface p-3 border border-primary-container/30">
+<img alt="Horticulture and landscaping placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</div>
+</article>
+</div>
+<article class="bg-surface border border-white/10 p-8 md:p-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">05</p>
+<h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">Sports Complex</h3>
+</div>
+<p class="text-white/60 font-body max-w-2xl">A broader gallery treatment for larger recreational developments with a denser six-frame composition.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[180px] md:auto-rows-[220px]">
+<div class="col-span-2 row-span-2 relative overflow-hidden border border-primary-container/30">
+<img alt="Sports complex placeholder 1" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative overflow-hidden bg-surface-container-high p-3">
+<img alt="Sports complex placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative overflow-hidden rounded-full border border-white/10">
+<img alt="Sports complex placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative overflow-hidden" style="clip-path: polygon(12% 0, 100% 0, 88% 100%, 0 100%);">
+<img alt="Sports complex placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="relative overflow-hidden border-t-4 border-primary-container">
+<img alt="Sports complex placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+<div class="col-span-2 relative overflow-hidden rounded-[40px] border border-white/10">
+<img alt="Sports complex placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</div>
+</article>
+</div>
+<div class="absolute top-0 right-0 opacity-[0.03] pointer-events-none select-none">
+<span class="text-[220px] font-headline font-black leading-none inline-block">SHOWCASE</span>
+</div>
+</section>
+<!-- Right Investments Section -->
+<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="right-investments" id="right-investments">
+<div class="container mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 space-y-8">
+<div class="flex items-center gap-4">
+<div class="w-16 h-1 bg-primary-container"></div>
+<span class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs">06 Right Investments</span>
+</div>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">
+                    Make the Right Investments in Real Estate and Construction through us
+                </h2>
+<p class="text-white/75 font-body text-lg leading-relaxed max-w-2xl">
+                    Watch your portfolio growing with utmost transparency and commitment through a construction partner focused on quality delivery, clear communication, and long-term value.
+                </p>
+<div class="grid grid-cols-2 gap-4 max-w-xl">
+<div class="border border-white/10 p-5 bg-surface-container-low">
+<p class="text-primary-container font-headline font-bold text-xs uppercase tracking-[0.3em] mb-2">Transparent Process</p>
+<p class="text-white/60 font-body text-sm leading-relaxed">Every phase is structured for clarity, visibility, and confident decision-making.</p>
+</div>
+<div class="border border-white/10 p-5 bg-surface-container-low">
+<p class="text-primary-container font-headline font-bold text-xs uppercase tracking-[0.3em] mb-2">Stable Growth</p>
+<p class="text-white/60 font-body text-sm leading-relaxed">Project planning and execution built around steady asset appreciation.</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-6">
+<div class="relative overflow-hidden border border-primary-container/30 p-4 md:p-6 bg-surface-container-low">
+<img alt="Right investments placeholder" class="w-full h-[360px] md:h-[520px] object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-container/20"></div>
+<div class="absolute bottom-0 left-0 w-32 h-32 border-t border-r border-white/15"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Portfolio Section -->
+<section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="projects-portfolio" id="projects-portfolio">
+<div class="container mx-auto relative z-10 space-y-20">
+<div class="max-w-4xl">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">07 Projects Portfolio</p>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-8xl leading-none tracking-tight mb-6">A Brief Story About The Portfolio</h2>
+<p class="text-white/75 font-body text-lg leading-relaxed max-w-3xl">
+                    We have carried out around 26 residential and 2 commercial projects in the year 20-24. Few of them are shown ahead.
+                </p>
+</div>
+<div class="space-y-16">
+<article class="border border-white/10 bg-surface p-8 md:p-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-8">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">07.1</p>
+<h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">Designer House</h3>
+<p class="text-white/60 font-body text-lg mt-2">C Sector DHA 2.</p>
+</div>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">6 Images</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[170px] md:auto-rows-[220px]">
+<img alt="Designer House C Sector DHA 2 placeholder 1" class="col-span-2 row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House C Sector DHA 2 placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[28px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House C Sector DHA 2 placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House C Sector DHA 2 placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House C Sector DHA 2 placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface-container-high p-2" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House C Sector DHA 2 placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</article>
+<article class="border border-white/10 bg-surface-container-high p-8 md:p-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-8">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">07.2</p>
+<h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">Designer House</h3>
+<p class="text-white/60 font-body text-lg mt-2">B Sector DHA 2.</p>
+</div>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">4 Images</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<img alt="Designer House B Sector DHA 2 placeholder 1" class="md:row-span-2 w-full h-[260px] md:h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-l-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House B Sector DHA 2 placeholder 2" class="w-full h-[260px] object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[36px_0_36px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House B Sector DHA 2 placeholder 3" class="w-full h-[260px] object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-white/10 p-2 bg-surface" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Designer House B Sector DHA 2 placeholder 4" class="md:col-span-2 w-full h-[260px] object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(0 0, 100% 0, 100% 100%, 6% 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</article>
+<article class="border border-white/10 bg-surface p-8 md:p-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-8">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">07.3</p>
+<h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">Overseas 3 Designer House</h3>
+</div>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">6 Images</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<img alt="Overseas 3 Designer House placeholder 1" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-t-[48px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 2" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 3" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-white/10 p-3 bg-surface-container-high" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 4" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-b-[48px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 5" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(0 0, 86% 0, 100% 100%, 14% 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Overseas 3 Designer House placeholder 6" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</article>
+<article class="border border-white/10 bg-surface-container-high p-8 md:p-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-8">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">07.4</p>
+<h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">L Block</h3>
+</div>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">5 Images</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-6 gap-4 auto-rows-[180px]">
+<img alt="L Block placeholder 1" class="md:col-span-3 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="L Block placeholder 2" class="md:col-span-3 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[30px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="L Block placeholder 3" class="md:col-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface p-2" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="L Block placeholder 4" class="md:col-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="L Block placeholder 5" class="md:col-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-t-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</article>
+<article class="border border-white/10 bg-surface p-8 md:p-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-8">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">07.5</p>
+<h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">Gulberg Farmhouse</h3>
+</div>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">6 Images</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[190px]">
+<img alt="Gulberg Farmhouse placeholder 1" class="col-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[48px_0_0_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_48px_0_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30 p-2 bg-surface-container-high" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_0_0_48px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_0_48px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Gulberg Farmhouse placeholder 6" class="col-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</article>
+<article class="border border-white/10 bg-surface-container-high p-8 md:p-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-8">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">07.6</p>
+<h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">Bahria Enclave</h3>
+</div>
+<span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">8 Images</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[170px] md:auto-rows-[210px]">
+<img alt="Bahria Enclave placeholder 1" class="col-span-2 row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[30px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface p-2 border border-white/10" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-t-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 7" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_36px_0_36px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Bahria Enclave placeholder 8" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[36px_0_36px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Delivered Projects Section -->
+<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" id="delivered-projects">
+<div class="container mx-auto relative z-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">08 Delivered Projects</p>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">Completed with clarity, precision, and intent</h2>
+</div>
+<p class="text-white/65 font-body text-lg max-w-xl">Each delivered project combines execution discipline with a design-forward result and documented client confidence.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<article class="border border-white/10 bg-surface-container-low overflow-hidden">
+<img alt="Delivered project placeholder 1" class="w-full h-64 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-8">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 01</p>
+<h3 class="text-white font-headline font-extrabold text-3xl mb-4">Residential Build</h3>
+<p class="text-white/70 font-body leading-relaxed">A complete residential delivery shaped around premium finishes, clear milestone tracking, and reliable execution standards.</p>
+</div>
+</article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden">
+<img alt="Delivered project placeholder 2" class="w-full h-64 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-8">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 02</p>
+<h3 class="text-white font-headline font-extrabold text-3xl mb-4">Contemporary Villa</h3>
+<p class="text-white/70 font-body leading-relaxed">A custom villa project executed with modern planning, disciplined procurement, and a strong emphasis on client transparency.</p>
+</div>
+</article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden">
+<img alt="Delivered project placeholder 3" class="w-full h-64 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-8">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 03</p>
+<h3 class="text-white font-headline font-extrabold text-3xl mb-4">Commercial Interior</h3>
+<p class="text-white/70 font-body leading-relaxed">A streamlined commercial interior completed with coordinated teams, defined quality benchmarks, and a polished finish language.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Under Working Projects Section -->
+<section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" id="under-working-projects">
+<div class="container mx-auto relative z-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">09 Under Working Projects</p>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">Active builds in motion</h2>
+</div>
+<p class="text-white/60 font-body text-lg max-w-xl">A live preview of projects currently under execution with supervision, quality tracking, and consistent site coordination.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<article class="border border-white/10 bg-surface overflow-hidden">
+<img alt="Under working project placeholder 1" class="w-full h-64 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-8">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">In Progress 01</p>
+<h3 class="text-white font-headline font-extrabold text-3xl mb-4">Executive Residence</h3>
+<p class="text-white/70 font-body leading-relaxed">A high-end residential construction moving through structural and finishing phases with continuous on-site supervision.</p>
+</div>
+</article>
+<article class="border border-white/10 bg-surface overflow-hidden">
+<img alt="Under working project placeholder 2" class="w-full h-64 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-8">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">In Progress 02</p>
+<h3 class="text-white font-headline font-extrabold text-3xl mb-4">Urban Designer Home</h3>
+<p class="text-white/70 font-body leading-relaxed">A modern designer home under active site execution with procurement, detailing, and quality assurance aligned to schedule.</p>
+</div>
+</article>
+<article class="border border-white/10 bg-surface overflow-hidden">
+<img alt="Under working project placeholder 3" class="w-full h-64 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-8">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">In Progress 03</p>
+<h3 class="text-white font-headline font-extrabold text-3xl mb-4">Landscape Estate</h3>
+<p class="text-white/70 font-body leading-relaxed">A broad estate project progressing through civil works, landscape planning, and finish coordination with disciplined controls.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- In House Services Section -->
+<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="in-house-services" id="in-house-services">
+<div class="container mx-auto relative z-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">10 In House Services</p>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">Integrated expertise under one roof</h2>
+</div>
+<p class="text-white/65 font-body text-lg max-w-2xl">A complete in-house service stack built to maintain quality, coordination, and design continuity from planning to finishing.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+<article class="border border-white/10 bg-surface-container-low overflow-hidden">
+<img alt="Architectural Services placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Architectural Services</h3><p class="text-white/65 font-body leading-relaxed">Design planning, structural coordination, and concept development managed with clarity from the earliest stage.</p></div>
+</article>
+<article class="border border-white/10 bg-primary-container overflow-hidden">
+<img alt="Modern Kitchens and Wardrobes placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Modern Kitchens &amp; Wardrobes</h3><p class="text-white/80 font-body leading-relaxed">Custom kitchen and wardrobe solutions combining clean detailing, storage logic, and durable finishing standards.</p></div>
+</article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden">
+<img alt="Solar System placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Solar System</h3><p class="text-white/65 font-body leading-relaxed">Energy-conscious solar integrations designed to support long-term operational efficiency and dependable output.</p></div>
+</article>
+<article class="border border-white/10 bg-surface-container-high overflow-hidden">
+<img alt="Interior Designing placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Interior Designing</h3><p class="text-white/65 font-body leading-relaxed">Material palettes, styling direction, and spatial planning shaped to fit the client brief and architecture.</p></div>
+</article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden">
+<img alt="Furnishing placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Furnishing</h3><p class="text-white/65 font-body leading-relaxed">Complete furnishing support from selection to setup for spaces that feel finished, balanced, and coherent.</p></div>
+</article>
+<article class="border border-white/10 bg-surface-container-high overflow-hidden">
+<img alt="Building Material placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Building Material</h3><p class="text-white/65 font-body leading-relaxed">Coordinated material sourcing under one roof to support quality, procurement speed, and project consistency.</p></div>
+</article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden">
+<img alt="Windows and Glass Works placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Windows and Glass Works</h3><p class="text-white/65 font-body leading-relaxed">Framing, glazing, and installation solutions tailored to performance, finish quality, and visual continuity.</p></div>
+</article>
+<article class="border border-white/10 bg-primary-container overflow-hidden">
+<img alt="Steel Works placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Steel Works</h3><p class="text-white/80 font-body leading-relaxed">In-house steel fabrication and execution with controlled detailing, durability, and disciplined site coordination.</p></div>
+</article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden">
+<img alt="Wood Works placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Wood Works</h3><p class="text-white/65 font-body leading-relaxed">Custom wood detailing and crafted built-ins developed to reinforce warmth, function, and finish precision.</p></div>
+</article>
+<article class="border border-white/10 bg-surface-container-high overflow-hidden">
+<img alt="Professional and Technical Labour placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Professional &amp; Technical Labour</h3><p class="text-white/65 font-body leading-relaxed">Experienced teams on site for specialized execution, coordination, and practical quality control throughout delivery.</p></div>
+</article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden md:col-span-2 xl:col-span-2">
+<img alt="Central Heating placeholder" class="w-full h-56 object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<div class="p-6"><h3 class="text-white font-headline font-bold text-2xl leading-tight mb-3">Central Heating</h3><p class="text-white/65 font-body leading-relaxed">Climate-responsive central heating installations planned for comfort, energy awareness, and smooth system integration.</p></div>
+</article>
+</div>
+</div>
+<div class="absolute left-0 bottom-0 opacity-[0.03] pointer-events-none select-none">
+<span class="text-[220px] font-headline font-black leading-none inline-block">SERVICES</span>
+</div>
+</section>
+<!-- What Makes Us Different Section -->
+<section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="what-makes-us-different" id="what-makes-us-different">
+<div class="container mx-auto relative z-10">
+<div class="max-w-4xl mb-14">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">11 What Makes Us Different</p>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight mb-6">A sharper operating model for high-trust construction</h2>
+<p class="text-white/65 font-body text-lg leading-relaxed">The company approach is built around transparency, site control, and convenience for both local and overseas clients.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 gap-5">
+<article class="border border-white/10 bg-surface p-6"><div class="text-primary-container font-headline font-black text-5xl mb-6">A</div><h3 class="text-white font-headline font-bold text-2xl mb-3">Percentage Basis</h3><p class="text-white/65 font-body leading-relaxed">Unlike standard market practice, they work on a project percentage basis to ensure optimum costs based on customer choice.</p></article>
+<article class="border border-white/10 bg-surface p-6"><div class="text-primary-container font-headline font-black text-5xl mb-6">B</div><h3 class="text-white font-headline font-bold text-2xl mb-3">Supervision</h3><p class="text-white/65 font-body leading-relaxed">Dedicated supervision is provided at every site to ensure quality and strict controls.</p></article>
+<article class="border border-white/10 bg-primary-container p-6"><div class="text-white font-headline font-black text-5xl mb-6">C</div><h3 class="text-white font-headline font-bold text-2xl mb-3">CCTV Installations</h3><p class="text-white/80 font-body leading-relaxed">CCTVs are installed at every site, giving customers remote access to monitor the progress of their project at any time.</p></article>
+<article class="border border-white/10 bg-surface p-6"><div class="text-primary-container font-headline font-black text-5xl mb-6">D</div><h3 class="text-white font-headline font-bold text-2xl mb-3">Complete Solutions</h3><p class="text-white/65 font-body leading-relaxed">They provide a one-stop platform for all construction-related solutions to offer maximum convenience.</p></article>
+<article class="border border-white/10 bg-surface p-6"><div class="text-primary-container font-headline font-black text-5xl mb-6">R</div><h3 class="text-white font-headline font-bold text-2xl mb-3">Overseas Customers</h3><p class="text-white/65 font-body leading-relaxed">Specially tailored packages for NRPs are designed to provide unique security for their investments.</p></article>
+</div>
+</div>
+</section>
+<!-- Other Companies Section -->
+<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="other-companies" id="other-companies">
+<div class="container mx-auto relative z-10 space-y-14">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-4 space-y-8 sticky top-28 self-start">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">12 Our Other Companies</p>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">Interiors 818</h2>
+</div>
+<p class="text-white/70 font-body text-lg leading-relaxed">Our Professional Interior Designers qualified from New Skills Acadmey Uk add vibrance and colours to your house. Chose from different interior designing styles like contemporary, modern, scandinivian, spanish or classical. Use warm or cool colour themes. Let our interiors team help you from planning till furnishing of your project.</p>
+</div>
+<div class="lg:col-span-8 grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[180px] md:auto-rows-[220px]">
+<img alt="Interiors 818 placeholder 1" class="col-span-2 row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[26px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface-container-high p-2" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 7" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_34px_0_34px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="Interiors 818 placeholder 8" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[34px_0_34px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</div>
+</div>
+</section>
+<!-- High End Lights Section -->
+<section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="high-end-lights" id="high-end-lights">
+<div class="container mx-auto relative z-10">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
+<div>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">13 High End Lights</p>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">Imported lighting curation for architectural spaces</h2>
+</div>
+<p class="text-white/65 font-body text-lg max-w-2xl">A broader twelve-frame display for feature lighting, ambient layers, and statement fixtures aligned with contemporary interiors.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-6 gap-4 auto-rows-[170px] md:auto-rows-[210px]">
+<img alt="High End Lights placeholder 1" class="col-span-2 md:col-span-2 md:row-span-2 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-primary-container/30" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[28px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface p-2 border border-white/10" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-b-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[0_30px_0_30px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 7" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[30px_0_30px_0]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 8" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" style="clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 9" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-[26px]" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 10" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 bg-surface-container-high p-2" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 11" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 rounded-full" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+<img alt="High End Lights placeholder 12" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 border-t-4 border-primary-container" src="https://placehold.co/1200x900/141c26/e2e2e2?text=High+End+Constructions"/>
+</div>
+</div>
+</section>
+<!-- Contact Us Section -->
+<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="contact-us" id="contact-us">
+<div class="container mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<div class="lg:col-span-5">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">14 Contact Us</p>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight mb-6">Start the conversation for your next build</h2>
+<p class="text-white/65 font-body text-lg leading-relaxed max-w-xl">Share your project type, location, or construction goals and the team can respond with the right direction, scope planning, and next steps.</p>
+</div>
+<div class="lg:col-span-7 border border-white/10 bg-surface-container-low p-8 md:p-10">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<label class="block"><span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Name</span><input class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="Your full name" type="text"/></label>
+<label class="block"><span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Email</span><input class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="name@example.com" type="email"/></label>
+<label class="block"><span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Phone</span><input class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="+92" type="tel"/></label>
+<label class="block"><span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Project Interest</span><select class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white focus:border-primary-container focus:ring-0"><option>Residential Construction</option><option>Interior Designing</option><option>Commercial Build</option><option>Overseas Package</option><option>Renovation</option></select></label>
+<label class="block md:col-span-2"><span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Message</span><textarea class="mt-3 w-full min-h-[180px] border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="Tell us about your project, timeline, and location"></textarea></label>
+<div class="md:col-span-2 flex flex-col md:flex-row md:items-center md:justify-between gap-4 pt-2">
+<p class="text-white/45 font-body text-sm">This demo form is UI-only and currently has no backend submission configured.</p>
+<button class="bg-primary-container text-white px-8 py-4 font-headline font-bold uppercase tracking-[0.2em] hover:brightness-110 transition-all" type="button">Send Inquiry</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="relative bg-surface-container-low px-12 md:px-32 py-12 border-t border-white/5">
+<div class="container mx-auto flex flex-col md:flex-row md:items-end md:justify-between gap-8">
+<div>
+<h2 class="text-white font-headline font-extrabold text-3xl md:text-4xl tracking-tight">High End Constructions</h2>
+<p class="text-white/55 font-body mt-3 max-w-xl">Premium construction, interiors, lighting, and execution services with transparent delivery and design-led thinking.</p>
+</div>
+<div class="flex flex-col md:items-end gap-3 text-white/55 font-body text-sm">
+<a class="hover:text-white transition-colors" href="#projects-portfolio">Projects Portfolio</a>
+<a class="hover:text-white transition-colors" href="#in-house-services">In House Services</a>
+<a class="hover:text-white transition-colors" href="#contact-us">Contact Us</a>
+<p>© 2026 High End Constructions. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>
