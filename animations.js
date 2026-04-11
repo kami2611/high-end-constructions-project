@@ -5,13 +5,22 @@ document.addEventListener("DOMContentLoaded", () => {
     ...document.querySelectorAll(
       "main > div, section .container > *, section article, section img, footer > div"
     ),
-  ];
-
-  revealTargets.forEach((element, index) => {
+  ].filter((element) => {
     if (element.closest("nav")) {
-      return;
+      return false;
     }
 
+    const className = typeof element.className === "string" ? element.className : "";
+    const isLargeGroupingBlock =
+      element.matches("section .container > div") &&
+      (className.includes("space-y-") ||
+        className.includes("grid") ||
+        element.querySelector("article"));
+
+    return !isLargeGroupingBlock;
+  });
+
+  revealTargets.forEach((element, index) => {
     element.classList.add("reveal-ready");
     element.style.setProperty("--reveal-delay", `${Math.min(index % 8, 7) * 70}ms`);
   });
@@ -26,7 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     },
     {
-      threshold: 0.14,
+      threshold: 0.08,
       rootMargin: "0px 0px -8% 0px",
     }
   );
