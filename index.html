@@ -148,8 +148,24 @@
 <div class="hidden lg:flex items-center space-x-10">
 <div class="flex items-center space-x-7 font-headline tracking-tight text-sm uppercase">
 <a class="text-slate-300 hover:text-white transition-colors" data-nav-link="about-company" href="#about-company">About</a>
-<a class="text-slate-300 hover:text-white transition-colors" data-nav-link="services-offered" href="#services-offered">Services</a>
-<a class="text-slate-300 hover:text-white transition-colors" data-nav-link="projects-portfolio" href="#projects-portfolio">Projects</a>
+<a class="text-slate-300 hover:text-white transition-colors" data-nav-link="in-house-services" href="#in-house-services">Services</a>
+
+
+
+<div class="relative group">
+<button class="text-slate-300 hover:text-white transition-colors flex items-center gap-2" type="button">
+<span>Projects</span>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<div class="absolute left-1/2 top-full pt-5 opacity-0 invisible -translate-x-1/2 translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+<div class="w-[280px] border border-white/10 bg-surface-container-low/95 backdrop-blur-xl p-4 shadow-2xl">
+<div class="grid grid-cols-1 gap-3 text-sm">
+<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="delivered-projects" href="#delivered-projects">Completed Projects</a>
+<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="under-working-projects" href="#under-working-projects">On Going Projects</a>
+</div>
+</div>
+</div>
+</div>
 <a class="text-slate-300 hover:text-white transition-colors" data-nav-link="contact-us" href="#contact-us">Contact</a>
 <div class="relative group">
 <button class="text-slate-300 hover:text-white transition-colors flex items-center gap-2" type="button">
@@ -165,8 +181,7 @@
 <a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="under-working-projects" href="#under-working-projects">Under Working</a>
 <a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="in-house-services" href="#in-house-services">In House Services</a>
 <a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="what-makes-us-different" href="#what-makes-us-different">What Makes Us Different</a>
-<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="other-companies" href="#other-companies">Interiors 818</a>
-<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="high-end-lights" href="#high-end-lights">High End Lights</a>
+
 </div>
 </div>
 </div>
@@ -395,100 +410,52 @@
 </div>
 </section>
 <!-- Company Organogram Section -->
-<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden" id="company-organogram">
-<div class="container mx-auto relative z-10">
-<div class="flex items-center space-x-6 mb-16">
-<div class="w-2 h-16 bg-primary-container"></div>
-<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">
-                    Company Organogram
-                </h2>
-</div>
-<!-- Organogram Hierarchy -->
-<div class="flex flex-col items-center space-y-12">
-<!-- Level 1: Owner -->
-<div class="flex flex-col items-center">
-<div class="relative w-40 h-40 md:w-48 md:h-48 rounded-full border-4 border-primary-container p-1 shadow-[0_0_30px_rgba(230,29,43,0.3)] bg-surface-container-high flex items-center justify-center">
-<img alt="Sheikh Mateen" class="w-full h-full rounded-full person-photo" src="./images/keep_these_people_only/owner_sheikh_mateen.jpg"/>
-</div>
-<div class="mt-4 text-center">
-<p class="text-primary-container font-headline font-bold uppercase tracking-widest text-xs">Owner</p>
-<p class="text-white font-headline text-xl font-bold">Sheikh Mateen</p>
-</div>
-</div>
-<!-- Other organogram roles removed per request. -->
-</div>
-</div>
-<!-- Background Decorative Motif -->
-<div class="absolute top-0 right-0 w-1/3 h-full opacity-5 pointer-events-none">
-<div class="absolute inset-0 bg-primary-container clip-arrow-head"></div>
-</div>
-</section>
-<!-- Interior Designing Team Section -->
+
+<!-- our Team Section -->
 <section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="services-offered" id="services-offered">
-<div class="container mx-auto relative z-10">
-<div class="flex flex-col mb-16">
-<div class="flex items-center space-x-4 mb-4">
-<div class="w-12 h-1 bg-primary-container"></div>
-<span class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs">Specialized Division</span>
-</div>
-<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">
-                    Interior Designing <span class="text-primary-container">Team</span>
-</h2>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-12 max-w-4xl">
-<!-- Team Member 1 -->
-<div class="flex flex-col items-center group">
-<div class="relative w-48 h-56 mb-6">
-<div class="absolute inset-0 bg-surface-container-high clip-triangle-up transition-transform duration-500 group-hover:scale-105 overflow-hidden">
-<img alt="Asad - GM Interiors" class="w-full h-full person-photo" src="./images/keep_these_people_only/asad_gm_id.jpg"/>
-</div>
-<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-4/5 h-[2px] bg-primary-container shadow-[0_0_15px_rgba(230,29,43,0.5)]"></div>
-</div>
-<div class="text-center">
-<h3 class="text-white font-headline font-bold text-xl mb-1">Asad</h3>
-<p class="text-primary-container font-headline text-xs uppercase tracking-widest font-bold">GM - Interiors</p>
-</div>
-</div>
-<!-- Team Member 2 -->
-<div class="flex flex-col items-center group">
-<div class="relative w-48 h-56 mb-6">
-<div class="absolute inset-0 bg-surface-container-high clip-triangle-up transition-transform duration-500 group-hover:scale-105 overflow-hidden">
-<img alt="Saad Ali Sayed - Architect and 3D visualization expert" class="w-full h-full person-photo" src="./images/keep_these_people_only/saad_ali_id.jpg"/>
-</div>
-<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-4/5 h-[2px] bg-primary-container shadow-[0_0_15px_rgba(230,29,43,0.5)]"></div>
-</div>
-<div class="text-center">
-<h3 class="text-white font-headline font-bold text-xl mb-1">Saad Ali Sayed</h3>
-<p class="text-primary-container font-headline text-xs uppercase tracking-widest font-bold">Architect / 3D Visualization Expert</p>
-</div>
-</div>
-<!-- Other interior team members removed per request. -->
-</div>
-</div>
+  <div class="container mx-auto relative z-10">
+    <div class="flex flex-col mb-16">
+      <div class="flex items-center space-x-4 mb-4">
+        <div class="w-12 h-1 bg-primary-container"></div>
+        <span class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs">Specialized Division</span>
+      </div>
+      <h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">
+        Our <span class="text-primary-container">Team</span>
+      </h2>
+    </div>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-12 max-w-4xl">
+      
+      <div class="flex flex-col items-center group">
+        <div class="relative w-60 h-56 mb-6">
+          <div class="absolute inset-0 bg-surface-container-high rounded-xl overflow-hidden">
+            <img alt="Asad - GM Interiors" class="w-full h-full object-cover person-photo transition-transform duration-500 group-hover:scale-105" src="./images/keep_these_people_only/asad_gm_id.jpg"/>
+          </div>
+          <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-4/5 h-[2px] bg-primary-container shadow-[0_0_15px_rgba(230,29,43,0.5)] z-10"></div>
+        </div>
+        <div class="text-center">
+          <h3 class="text-white font-headline font-bold text-xl mb-1">Asad</h3>
+          <p class="text-primary-container font-headline text-xs uppercase tracking-widest font-bold">GM - Interiors</p>
+        </div>
+      </div>
+      
+      <div class="flex flex-col items-center group">
+        <div class="relative w-60 h-56 mb-6">
+          <div class="absolute inset-0 bg-surface-container-high rounded-xl overflow-hidden">
+            <img alt="Saad Ali Sayed - Architect and 3D visualization expert" class="w-full h-full object-cover person-photo transition-transform duration-500 group-hover:scale-105" src="./images/keep_these_people_only/saad_ali_id.jpg"/>
+          </div>
+          <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-4/5 h-[2px] bg-primary-container shadow-[0_0_15px_rgba(230,29,43,0.5)] z-10"></div>
+        </div>
+        <div class="text-center">
+          <h3 class="text-white font-headline font-bold text-xl mb-1">Saad Ali Sayed</h3>
+          <p class="text-primary-container font-headline text-xs uppercase tracking-widest font-bold">Architect / 3D Visualization Expert</p>
+        </div>
+      </div>
+      
+    </div>
+  </div>
 </section>
-<!-- Operations Team Section -->
-<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden">
-<div class="container mx-auto relative z-10">
-<div class="flex flex-col items-end mb-16 text-right">
-<div class="flex items-center space-x-4 mb-4">
-<span class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs">Site Execution</span>
-<div class="w-12 h-1 bg-primary-container"></div>
-</div>
-<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">
-                    Operations <span class="text-primary-container">Team</span>
-</h2>
-</div>
-<!-- Operations team members removed per request. -->
-<div class="border border-dashed border-white/15 bg-surface-container-low px-8 py-12 text-center">
-<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Current Status</p>
-<p class="text-white font-headline text-3xl md:text-4xl">No staff found</p>
-</div>
-</div>
-<!-- Decorative vision text repeat -->
-<div class="absolute -bottom-12 left-0 opacity-[0.02] pointer-events-none select-none">
-<span class="text-[200px] font-headline font-black leading-none inline-block">TEAMS</span>
-</div>
-</section>
+
 <!-- Services Offered Section -->
 <section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5">
 <div class="container mx-auto relative z-10">
@@ -1105,36 +1072,27 @@
 <div class="container mx-auto relative z-10">
 <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
 <div>
-<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">08 Delivered Projects</p>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">15 Delivered Projects</p>
 <h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">Completed with clarity, precision, and intent</h2>
 </div>
-<p class="text-white/65 font-body text-lg max-w-xl">Each delivered project combines execution discipline with a design-forward result and documented client confidence.</p>
+<p class="text-white/65 font-body text-lg max-w-2xl">Every card keeps a dedicated image slot ready for project photography, while the address and short overview make the section usable before the final media is added.</p>
 </div>
-<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-<article class="border border-white/10 bg-surface-container-low overflow-hidden">
-<img alt="Delivered project placeholder 1" class="w-full h-64 object-cover  hover:-0 transition-all duration-500" src="./images/designer_house_c%20sector/59.jpg"/>
-<div class="p-8">
-<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 01</p>
-<h3 class="text-white font-headline font-extrabold text-3xl mb-4">Residential Build</h3>
-<p class="text-white/70 font-body leading-relaxed">A complete residential delivery shaped around premium finishes, clear milestone tracking, and reliable execution standards.</p>
-</div>
-</article>
-<article class="border border-white/10 bg-surface-container-low overflow-hidden">
-<img alt="Delivered project placeholder 2" class="w-full h-64 object-cover  hover:-0 transition-all duration-500" src="./images/designer_house_b_sector/69.jpg"/>
-<div class="p-8">
-<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 02</p>
-<h3 class="text-white font-headline font-extrabold text-3xl mb-4">Contemporary Villa</h3>
-<p class="text-white/70 font-body leading-relaxed">A custom villa project executed with modern planning, disciplined procurement, and a strong emphasis on client transparency.</p>
-</div>
-</article>
-<article class="border border-white/10 bg-surface-container-low overflow-hidden">
-<img alt="Delivered project placeholder 3" class="w-full h-64 object-cover  hover:-0 transition-all duration-500" src="./images/overseas_3_designer/75.jpg"/>
-<div class="p-8">
-<p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 03</p>
-<h3 class="text-white font-headline font-extrabold text-3xl mb-4">Commercial Interior</h3>
-<p class="text-white/70 font-body leading-relaxed">A streamlined commercial interior completed with coordinated teams, defined quality benchmarks, and a polished finish language.</p>
-</div>
-</article>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[26px_12px_18px_12px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(230,29,43,0.16),rgba(12,20,30,0.25)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 01</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">547 St 47 Phase 7 Bahria 10 Marla</h3><p class="text-white/70 font-body leading-relaxed">A compact family residence delivered with disciplined site coordination, controlled finishing quality, and a clean handover-ready presentation.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[14px_28px_14px_18px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(255,255,255,0.08),rgba(12,20,30,0.22)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 02</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">392A Bahria Spring North 12 Marla</h3><p class="text-white/70 font-body leading-relaxed">A twelve marla build completed with strong structural execution, balanced facade detailing, and consistent milestone reporting.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[22px_12px_28px_12px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(230,29,43,0.12),rgba(255,255,255,0.06)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 03</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">18B Overseas 4 Phase 8 Bahria 10 Marla</h3><p class="text-white/70 font-body leading-relaxed">A designer-focused overseas client project delivered with clear approvals, schedule discipline, and a premium finish language.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[12px_24px_12px_30px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(255,255,255,0.05),rgba(230,29,43,0.14)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 04</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">731 D Sector Phase 8 Bahria 12 Marla</h3><p class="text-white/70 font-body leading-relaxed">A mid-scale residence completed through coordinated civil, architectural, and finishing execution with close supervision.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[28px_14px_18px_14px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(230,29,43,0.18),rgba(12,20,30,0.18)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 05</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">100 St 6 Sector C DHA 2 Islamabad 1 Kanal</h3><p class="text-white/70 font-body leading-relaxed">A one kanal home delivered with a polished exterior language, refined planning decisions, and controlled finishing standards.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[14px_18px_32px_12px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(255,255,255,0.09),rgba(230,29,43,0.08)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 06</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">3 St 3C Sector B DHA 2 Islamabad 1 Kanal</h3><p class="text-white/70 font-body leading-relaxed">A spacious one kanal project delivered with crisp detailing, site discipline, and dependable client communication throughout execution.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[24px_12px_18px_12px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(230,29,43,0.14),rgba(255,255,255,0.04)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 07</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">1188 L Block Phase 8 Bahria 10 Marla</h3><p class="text-white/70 font-body leading-relaxed">A ten marla residence finished with schedule control, coordinated material flow, and a confident contemporary build outcome.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[12px_30px_12px_18px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(255,255,255,0.07),rgba(12,20,30,0.2)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 08</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">1234 St 24 Ali Block Phase 8 Bahria 5 Marla</h3><p class="text-white/70 font-body leading-relaxed">A five marla home completed with smart space use, disciplined sequencing, and a compact yet premium delivery standard.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[18px_12px_26px_12px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(230,29,43,0.1),rgba(255,255,255,0.08)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 09</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">504 Overseas 3 Phase 8 Bahria 14 Marla</h3><p class="text-white/70 font-body leading-relaxed">A fourteen marla overseas-oriented build delivered with controlled approvals, premium selections, and strong site governance.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[26px_14px_14px_24px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(255,255,255,0.05),rgba(230,29,43,0.14)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 10</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">3 St 3C Sector B DHA 2 Islamabad 1 Kanal</h3><p class="text-white/70 font-body leading-relaxed">A second one kanal DHA 2 delivery documented as a separate completed project with precise scheduling and finish control.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[12px_26px_12px_30px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(230,29,43,0.16),rgba(12,20,30,0.16)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 11</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">39Q Sector M Bahria Enclave Islamabad 10 Marla</h3><p class="text-white/70 font-body leading-relaxed">A Bahria Enclave residence completed with clear technical coordination, steady progress monitoring, and a refined final handover.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[28px_12px_18px_12px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(255,255,255,0.08),rgba(230,29,43,0.1)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 12</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">Surayya Meddicsi Main Road PWD Islamabad</h3><p class="text-white/70 font-body leading-relaxed">A commercial delivery shaped around visibility, functional planning, and dependable execution for a prominent road-facing address.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[16px_24px_16px_24px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(230,29,43,0.12),rgba(255,255,255,0.06)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 13</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">28 St 15 Sector C DHA 5 Islamabad 1 Kanal</h3><p class="text-white/70 font-body leading-relaxed">A one kanal DHA 5 build delivered with robust supervision, clean detailing, and a composed high-value residential finish.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[12px_20px_32px_12px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(255,255,255,0.06),rgba(230,29,43,0.16)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 14</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">141C St 5B Zone 2 Garden City 14 Marla</h3><p class="text-white/70 font-body leading-relaxed">A fourteen marla Garden City residence completed with consistent technical control and a premium, client-ready final finish.</p></div></article>
+<article class="border border-white/10 bg-surface-container-low overflow-hidden flex flex-col rounded-[24px_12px_24px_18px]"><div class="h-56 border-b border-white/10 bg-[linear-gradient(135deg,rgba(230,29,43,0.15),rgba(12,20,30,0.15)),linear-gradient(180deg,#18202a,#0f1722)] flex items-center justify-center text-center px-6"><div><p class="text-white/35 font-headline font-bold uppercase tracking-[0.35em] text-xs mb-3">Image Slot</p><p class="text-white/60 font-body text-sm">Add project photography here</p></div></div><div class="p-8"><p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">Delivered 15</p><h3 class="text-white font-headline font-extrabold text-3xl mb-4">Overseas 5 Bahria Town Phase 8</h3><p class="text-white/70 font-body leading-relaxed">An overseas-facing Bahria Town delivery completed with remote coordination, dependable updates, and a refined final build package.</p></div></article>
 </div>
 </div>
 </section>
@@ -1144,7 +1102,7 @@
 <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
 <div>
 <p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">09 Under Working Projects</p>
-<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">Active builds in motion</h2>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">On Going Projects</h2>
 </div>
 <p class="text-white/60 font-body text-lg max-w-xl">A live preview of projects currently under execution with supervision, quality tracking, and consistent site coordination.</p>
 </div>
@@ -1279,7 +1237,7 @@
 </div>
 </section>
 <!-- High End Lights Section -->
-<section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="high-end-lights" id="high-end-lights">
+<!-- <section class="relative bg-surface-container-low py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="high-end-lights" id="high-end-lights">
 <div class="container mx-auto relative z-10">
 <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
 <div>
@@ -1303,12 +1261,47 @@
 <img alt="High End Lights placeholder 12" class="md:col-span-4 md:row-span-2 w-full h-full object-cover  hover:-0 transition-all duration-500 border-t-4 border-primary-container rounded-[0_0_26px_10px]" src="./images/high_end_lights/133.jpg"/>
 </div>
 </div>
+</section> -->
+<!-- Prestigious Clients Section -->
+<section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" id="prestigious-clients">
+<div class="container mx-auto relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<div class="lg:col-span-4 space-y-6">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs">our Prestigious Clients</p>
+<h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight">Prestigious Clients</h2>
+<p class="text-white/65 font-body text-lg leading-relaxed">best clients we have worked with so far</p>
+</div>
+<div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+<article class="border border-white/10 bg-surface-container-low p-8 rounded-[30px_12px_18px_12px]">
+<div class="h-28 border border-white/10 bg-surface flex items-center justify-center rounded-[22px_10px_18px_10px] mb-6">
+<img alt="Apex Estates logo" class="w-36 h-16 object-contain" src="./images/prestigious_clients/apex-estates.svg"/>
+</div>
+<h3 class="text-white font-headline font-bold text-2xl mb-3">Apex Estates</h3>
+<p class="text-white/65 font-body leading-relaxed">Dummy prestige client representing premium residential development partnerships and execution-led delivery expectations.</p>
+</article>
+<article class="border border-white/10 bg-primary-container p-8 rounded-[16px_32px_16px_20px]">
+<div class="h-28 border border-white/10 bg-white/10 flex items-center justify-center rounded-[12px_24px_12px_18px] mb-6">
+<img alt="Sterling Retail Group logo" class="w-36 h-16 object-contain" src="./images/prestigious_clients/sterling-retail.svg"/>
+</div>
+<h3 class="text-white font-headline font-bold text-2xl mb-3">Sterling Retail Group</h3>
+<p class="text-white/80 font-body leading-relaxed">Dummy commercial brand for retail and customer-facing fit-outs that require speed, precision, and polished finishing.</p>
+</article>
+<article class="border border-white/10 bg-surface-container-low p-8 rounded-[24px_12px_28px_12px]">
+<div class="h-28 border border-white/10 bg-surface flex items-center justify-center rounded-[18px_12px_24px_12px] mb-6">
+<img alt="Horizon Hospitality logo" class="w-36 h-16 object-contain" src="./images/prestigious_clients/horizon-hospitality.svg"/>
+</div>
+<h3 class="text-white font-headline font-bold text-2xl mb-3">Horizon Hospitality</h3>
+<p class="text-white/65 font-body leading-relaxed">Dummy hospitality client placeholder for boutique venues, lighting-heavy interiors, and guest experience-focused upgrades.</p>
+</article>
+</div>
+</div>
+</div>
 </section>
 <!-- Contact Us Section -->
 <section class="relative bg-surface py-24 md:py-32 px-12 md:px-32 overflow-hidden border-t border-white/5" data-nav-section="contact-us" id="contact-us">
 <div class="container mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
 <div class="lg:col-span-5">
-<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">14 Contact Us</p>
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-4">15 Contact Us</p>
 <h2 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-none tracking-tight mb-6">Start the conversation for your next build</h2>
 <p class="text-white/65 font-body text-lg leading-relaxed max-w-xl">Share your project type, location, or construction goals and the team can respond with the right direction, scope planning, and next steps.</p>
 </div>
@@ -1329,17 +1322,56 @@
 </section>
 <!-- Footer -->
 <footer class="relative bg-surface-container-low px-12 md:px-32 py-12 border-t border-white/5">
-<div class="container mx-auto flex flex-col md:flex-row md:items-end md:justify-between gap-8">
-<div>
+<div class="container mx-auto grid grid-cols-1 xl:grid-cols-12 gap-8">
+<div class="xl:col-span-4 border border-white/10 bg-surface px-8 py-8 rounded-[34px_14px_18px_14px]">
 <h2 class="text-white font-headline font-extrabold text-3xl md:text-4xl tracking-tight">High End Constructions</h2>
 <p class="text-white/55 font-body mt-3 max-w-xl">Premium construction, interiors, lighting, and execution services with transparent delivery and design-led thinking.</p>
+<div class="mt-6 flex flex-wrap gap-3 text-[11px] uppercase tracking-[0.28em] font-headline text-primary-container">
+<span class="border border-primary-container/30 px-3 py-2">Construction</span>
+<span class="border border-primary-container/30 px-3 py-2">Interiors 818</span>
+<span class="border border-primary-container/30 px-3 py-2">High End Lights</span>
 </div>
-<div class="flex flex-col md:items-end gap-3 text-white/55 font-body text-sm">
-<a class="hover:text-white transition-colors" href="#projects-portfolio">Projects Portfolio</a>
+</div>
+<div class="xl:col-span-5 border border-white/10 bg-surface px-8 py-8 rounded-[16px_36px_16px_20px]">
+<p class="text-primary-container font-headline font-bold uppercase tracking-[0.35em] text-xs mb-5">Office Contact</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<h3 class="text-white font-headline font-bold text-2xl mb-3">Islamabad Office</h3>
+<p class="text-white/70 font-body leading-relaxed">Off No 4, 5, 6, LGF B38, Street 27, Sector F, Business Avenue, DHA 1 Islamabad</p>
+</div>
+<div class="space-y-4 text-white/70 font-body">
+<div>
+<p class="text-white/40 uppercase tracking-[0.25em] text-xs font-headline mb-2">Call</p>
+<a class="block hover:text-white transition-colors" href="tel:+92518733030">00-92-51-8733030</a>
+<a class="block hover:text-white transition-colors" href="tel:+92518733040">00-92-51-8733040</a>
+<a class="block hover:text-white transition-colors" href="tel:+923005009747">00-92-300-5009747</a>
+</div>
+<div>
+<p class="text-white/40 uppercase tracking-[0.25em] text-xs font-headline mb-2">Email</p>
+<a class="block hover:text-white transition-colors break-all" href="mailto:highendconstructionspk@gmail.com">highendconstructionspk@gmail.com</a>
+<a class="block hover:text-white transition-colors break-all" href="mailto:interiors818@gmail.com">interiors818@gmail.com</a>
+</div>
+</div>
+</div>
+</div>
+<div class="xl:col-span-3 border border-white/10 bg-primary-container px-8 py-8 rounded-[20px_16px_34px_16px] text-white">
+<p class="font-headline font-bold uppercase tracking-[0.35em] text-xs mb-5">Socials</p>
+<div class="space-y-4">
+<a class="flex items-center justify-between gap-4 border border-white/15 bg-white/5 px-4 py-4 rounded-[16px_10px_16px_10px] hover:bg-white/10 transition-colors" href="https://www.instagram.com/highendconstructionspk/" rel="noreferrer" target="_blank"><span class="flex items-center gap-3"><svg aria-hidden="true" class="w-5 h-5" fill="none" viewBox="0 0 24 24"><rect stroke="currentColor" stroke-width="1.8" x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.8"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"></circle></svg><span class="font-body">Instagram</span></span><span class="text-xs uppercase tracking-[0.25em]">Visit</span></a>
+<a class="flex items-center justify-between gap-4 border border-white/15 bg-white/5 px-4 py-4 rounded-[10px_16px_10px_16px] hover:bg-white/10 transition-colors" href="https://www.facebook.com/" rel="noreferrer" target="_blank"><span class="flex items-center gap-3"><svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.5 1.6-1.5h1.7V3.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.4v2.2H7.9V13h2.7v8h2.9z"></path></svg><span class="font-body">Facebook</span></span><span class="text-xs uppercase tracking-[0.25em]">Visit</span></a>
+<a class="flex items-center justify-between gap-4 border border-white/15 bg-white/5 px-4 py-4 rounded-[16px_10px_22px_10px] hover:bg-white/10 transition-colors" href="https://www.linkedin.com/" rel="noreferrer" target="_blank"><span class="flex items-center gap-3"><svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.94 8.5H3.56V20h3.38V8.5zm.23-3.57c0-1.08-.81-1.93-1.92-1.93-1.12 0-1.93.85-1.93 1.93 0 1.06.79 1.92 1.9 1.92h.03c1.14 0 1.92-.86 1.92-1.92zM20.44 13.08c0-3.45-1.84-5.05-4.3-5.05-1.98 0-2.87 1.1-3.37 1.86V8.5H9.39c.05.92 0 11.5 0 11.5h3.38v-6.42c0-.35.03-.69.13-.94.28-.69.92-1.4 1.99-1.4 1.4 0 1.96 1.05 1.96 2.58V20h3.38v-6.92z"></path></svg><span class="font-body">LinkedIn</span></span><span class="text-xs uppercase tracking-[0.25em]">Visit</span></a>
+<a class="flex items-center justify-between gap-4 border border-white/15 bg-white/5 px-4 py-4 rounded-[12px_20px_12px_20px] hover:bg-white/10 transition-colors" href="https://www.youtube.com/" rel="noreferrer" target="_blank"><span class="flex items-center gap-3"><svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M21.6 7.2a2.94 2.94 0 0 0-2.07-2.08C17.69 4.6 12 4.6 12 4.6s-5.69 0-7.53.52A2.94 2.94 0 0 0 2.4 7.2 30.9 30.9 0 0 0 1.9 12c0 1.63.18 3.23.5 4.8a2.94 2.94 0 0 0 2.07 2.08c1.84.52 7.53.52 7.53.52s5.69 0 7.53-.52a2.94 2.94 0 0 0 2.07-2.08c.32-1.57.5-3.17.5-4.8s-.18-3.23-.5-4.8zM9.7 15.23V8.77L15.4 12 9.7 15.23z"></path></svg><span class="font-body">YouTube</span></span><span class="text-xs uppercase tracking-[0.25em]">Watch</span></a>
+</div>
+</div>
+</div>
+<div class="container mx-auto mt-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-white/50 font-body text-sm">
+<div class="flex flex-wrap gap-x-6 gap-y-2">
+<a class="hover:text-white transition-colors" href="#delivered-projects">Completed Projects</a>
+<a class="hover:text-white transition-colors" href="#under-working-projects">On Going Projects</a>
 <a class="hover:text-white transition-colors" href="#in-house-services">In House Services</a>
-<a class="hover:text-white transition-colors" href="#contact-us">Contact Us</a>
-<p>© 2026 High End Constructions. All rights reserved.</p>
+<a class="hover:text-white transition-colors" href="#prestigious-clients">Prestigious Clients</a>
 </div>
+<p>© 2026 High End Constructions. All rights reserved.</p>
 </div>
 </footer>
 </body></html>

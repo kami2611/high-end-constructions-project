@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" role="img" aria-labelledby="title desc">
+  <title id="title">Apex Estates</title>
+  <desc id="desc">Dummy logo for Apex Estates</desc>
+  <rect width="320" height="120" rx="24" fill="#141c26"/>
+  <path d="M60 88 100 30l40 58h-20l-8-14H88l-8 14H60Zm38-29h14l-7-12-7 12Z" fill="#e61d2b"/>
+  <text x="160" y="54" fill="#f4f7fb" font-family="Space Grotesk, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3">APEX</text>
+  <text x="160" y="82" fill="#8f99a8" font-family="Manrope, Arial, sans-serif" font-size="13" letter-spacing="4">ESTATES</text>
+</svg>
