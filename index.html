@@ -1243,16 +1243,45 @@
 </div>
 <div class="lg:col-span-7 border border-white/10 bg-surface-container-low p-8 md:p-10">
 <form action="https://api.web3forms.com/submit" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-5">
-<input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
-<label class="block"><span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Name</span><input name="name" class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="Your full name" type="text"/></label>
-<label class="block"><span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Email</span><input name="email" class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="name@example.com" type="email"/></label>
-<label class="block"><span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Phone</span><input name="phone" class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="+92" type="tel"/></label>
-<label class="block"><span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Project Interest</span><select name="project_interest" class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white focus:border-primary-container focus:ring-0"><option>Residential Construction</option><option>Interior Designing</option><option>Commercial Build</option><option>Overseas Package</option><option>Renovation</option></select></label>
-<label class="block md:col-span-2"><span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Message</span><textarea name="message" class="mt-3 w-full min-h-[180px] border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="Tell us about your project, timeline, and location"></textarea></label>
-<div class="md:col-span-2 flex flex-col md:flex-row md:items-center md:justify-between gap-4 pt-2">
-<p class="text-white/45 font-body text-sm">Your message will be sent to High End Constructions.</p>
-<button class="bg-primary-container text-white px-8 py-4 font-headline font-bold uppercase tracking-[0.2em] hover:brightness-110 transition-all" type="submit">Send Inquiry</button>
-</div>
+  
+  <input type="hidden" name="access_key" value="a70b1ffa-fa29-48c6-88db-a559548326b4">
+
+  <label class="block">
+    <span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Name</span>
+    <input name="name" required class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="Your full name" type="text"/>
+  </label>
+  
+  <label class="block">
+    <span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Email</span>
+    <input name="email" required class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="name@example.com" type="email"/>
+  </label>
+  
+  <label class="block">
+    <span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Phone</span>
+    <input name="phone" class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="+92" type="tel"/>
+  </label>
+  
+  <label class="block">
+    <span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Project Interest</span>
+    <select name="project_interest" class="mt-3 w-full border border-white/10 bg-surface px-4 py-4 text-white focus:border-primary-container focus:ring-0">
+      <option value="Residential Construction">Residential Construction</option>
+      <option value="Interior Designing">Interior Designing</option>
+      <option value="Commercial Build">Commercial Build</option>
+      <option value="Overseas Package">Overseas Package</option>
+      <option value="Renovation">Renovation</option>
+    </select>
+  </label>
+  
+  <label class="block md:col-span-2">
+    <span class="text-white/70 text-sm uppercase tracking-[0.2em] font-headline">Message</span>
+    <textarea name="message" required class="mt-3 w-full min-h-[180px] border border-white/10 bg-surface px-4 py-4 text-white placeholder:text-white/30 focus:border-primary-container focus:ring-0" placeholder="Tell us about your project, timeline, and location"></textarea>
+  </label>
+  
+  <div class="md:col-span-2 flex flex-col md:flex-row md:items-center md:justify-between gap-4 pt-2">
+    <p class="text-white/45 font-body text-sm">Form powered by Web3Forms.</p>
+    <button type="submit" class="bg-primary-container text-white px-8 py-4 font-headline font-bold uppercase tracking-[0.2em] hover:brightness-110 transition-all">Send Inquiry</button>
+  </div>
+
 </form>
 </div>
 </div>
