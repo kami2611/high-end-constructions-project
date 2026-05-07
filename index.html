@@ -162,7 +162,6 @@
 <div class="w-[280px] border border-white/10 bg-surface-container-low/95 backdrop-blur-xl p-4 shadow-2xl">
 <div class="grid grid-cols-1 gap-3 text-sm">
 <a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="delivered-projects" href="#delivered-projects">Completed Projects</a>
-<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="under-working-projects" href="#under-working-projects">On Going Projects</a>
 </div>
 </div>
 </div>
@@ -179,7 +178,6 @@
 <a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="showcase-collections" href="#showcase-collections">Signature Spaces</a>
 <a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="right-investments" href="#right-investments">Right Investments</a>
 <a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="delivered-projects" href="#delivered-projects">Delivered Projects</a>
-<a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="under-working-projects" href="#under-working-projects">Under Working</a>
 <a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="in-house-services" href="#in-house-services">In House Services</a>
 <a class="p-3 border border-white/5 text-slate-300 hover:text-white hover:border-primary-container/50 transition-all" data-nav-link="what-makes-us-different" href="#what-makes-us-different">What Makes Us Different</a>
 
@@ -937,6 +935,8 @@
 <img alt="Bahria Enclave placeholder 10" class="md:col-span-6 md:row-span-2 w-full h-full object-cover  hover:-0 transition-all duration-500 border border-primary-container/30 rounded-[10px_10px_30px_10px]" src="./images/bahria_enclave/98.jpg"/>
 </div>
 </article>
+<!-- Dynamic portfolio sections from Sanity (added after Bahria Enclave) -->
+<div id="dynamic-portfolio-sections"></div>
 </div>
 </div>
 </section>
@@ -1074,16 +1074,12 @@
 </div>
 <p class="text-white/70 font-body text-lg leading-relaxed">Our Professional Interior Designers qualified from New Skills Acadmey Uk add vibrance and colours to your house. Chose from different interior designing styles like contemporary, modern, scandinivian, spanish or classical. Use warm or cool colour themes. Let our interiors team help you from planning till furnishing of your project.</p>
 </div>
-<div class="lg:col-span-8 grid grid-cols-2 md:grid-cols-12 gap-4 auto-rows-[120px] md:auto-rows-[86px]">
-<img alt="Interiors 818 placeholder 1" class="col-span-2 md:col-span-6 md:row-span-4 w-full h-full object-cover  hover:-0 transition-all duration-500 border border-primary-container/30 rounded-[34px_12px_12px_12px]" src="./images/interior_818/113.jpg"/>
-<img alt="Interiors 818 placeholder 2" class="md:col-span-3 md:row-span-2 w-full h-full object-cover  hover:-0 transition-all duration-500 rounded-[26px]" src="./images/interior_818/114.jpg"/>
-<img alt="Interiors 818 placeholder 3" class="md:col-span-3 md:row-span-2 w-full h-full object-cover  hover:-0 transition-all duration-500 rounded-full" src="./images/interior_818/115.jpg"/>
-<img alt="Interiors 818 placeholder 4" class="md:col-span-2 md:row-span-2 w-full h-full object-cover  hover:-0 transition-all duration-500 bg-surface-container-high p-2 rounded-[12px_24px_12px_12px]" src="./images/interior_818/116.jpg"/>
-<img alt="Interiors 818 placeholder 5" class="md:col-span-4 md:row-span-2 w-full h-full object-cover  hover:-0 transition-all duration-500 border-b-4 border-primary-container rounded-[10px_10px_30px_10px]" src="./images/interior_818/117.jpg"/>
-<img alt="Interiors 818 placeholder 6" class="md:col-span-2 md:row-span-2 w-full h-full object-cover  hover:-0 transition-all duration-500" style="clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);" src="./images/interior_818/118.jpg"/>
-<img alt="Interiors 818 placeholder 7" class="md:col-span-3 md:row-span-2 w-full h-full object-cover  hover:-0 transition-all duration-500 rounded-[0_34px_0_34px]" src="./images/interior_818/119.jpg"/>
-<img alt="Interiors 818 placeholder 8" class="md:col-span-3 md:row-span-2 w-full h-full object-cover  hover:-0 transition-all duration-500 rounded-[34px_0_34px_0]" src="./images/interior_818/120.jpg"/>
+<!-- <div class="lg:col-span-8 space-y-10" id="interiors-818-sections">
+<p class="text-white/40 font-body">Loading sections...</p>
+</div> -->
 </div>
+<div class="lg:col-span-8 space-y-10" id="interiors-818-sections">
+<p class="text-white/40 font-body">Loading sections...</p>
 </div>
 </div>
 </section>
@@ -1097,11 +1093,12 @@
         <p class="text-white/65 font-body text-lg leading-relaxed"></p>
       </div>
       
-      <div id="prestigious-clients-grid" class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-6">
-        <p class="text-white/60">Loading clients from Sanity...</p>
-      </div>
+      
       
     </div>
+    <div id="prestigious-clients-grid" class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <p class="text-white/60">Loading clients from Sanity...</p>
+      </div>
   </div>
 </section>
 </section>
@@ -1195,7 +1192,6 @@
   <div class="container mx-auto mt-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-white/50 font-body text-sm">
     <div class="flex flex-wrap gap-x-6 gap-y-2">
       <a class="hover:text-white transition-colors" href="#delivered-projects">Completed Projects</a>
-      <a class="hover:text-white transition-colors" href="#under-working-projects">On Going Projects</a>
       <a class="hover:text-white transition-colors" href="#in-house-services">In House Services</a>
       <a class="hover:text-white transition-colors" href="#prestigious-clients">Prestigious Clients</a>
     </div>
@@ -1210,33 +1206,29 @@
 
   // 2. Sanity Client Configuration
   const client = createClient({
-    projectId: 'wyacridc', // Your project ID
+    projectId: 'wyacridc',
     dataset: 'production',
-    useCdn: true, 
-    apiVersion: '2026-04-14', 
+    useCdn: true,
+    apiVersion: '2026-04-14',
   });
 
   // 3. Image URL Helper
   const builder = imageUrlBuilder(client);
   function urlFor(source) {
-    return builder.image(source).width(800).url(); 
+    return builder.image(source).width(1200).url();
   }
 
   // 4. Fetch and Render: Site Settings (Footer Data)
   async function loadSiteSettings() {
     try {
-      // Fetching the first document of type 'siteSettings'
       const settings = await client.fetch('*[_type == "siteSettings"][0]');
-      
       if (!settings) return;
 
-      // Inject Address
       const addressContainer = document.getElementById('dynamic-address');
       if (addressContainer && settings.address) {
         addressContainer.innerText = settings.address;
       }
 
-      // Inject Contact
       const contactsContainer = document.getElementById('dynamic-contacts');
       if (contactsContainer && settings.contact) {
         contactsContainer.innerHTML = `
@@ -1245,7 +1237,6 @@
         `;
       }
 
-      // Inject Email
       const emailsContainer = document.getElementById('dynamic-emails');
       if (emailsContainer && settings.email) {
         emailsContainer.innerHTML = `
@@ -1254,137 +1245,160 @@
         `;
       }
 
-      // Inject Social Links
+      // Inject Social Links — only show platforms that have a URL value set in Sanity
       const socialsContainer = document.getElementById('dynamic-socials');
-      if (socialsContainer && settings.socialLinks && settings.socialLinks.length > 0) {
-        socialsContainer.innerHTML = settings.socialLinks.map((url, index) => {
-          let platform = 'Website';
-          let actionText = 'Visit';
-          
-          // Default globe/link icon
-          let icon = `<svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg>`;
-          
-          // Detect platform based on URL
-          if (url.includes('instagram.com')) {
-            platform = 'Instagram';
-            icon = `<svg aria-hidden="true" class="w-5 h-5" fill="none" viewBox="0 0 24 24"><rect stroke="currentColor" stroke-width="1.8" x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.8"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"></circle></svg>`;
-          } else if (url.includes('facebook.com')) {
-            platform = 'Facebook';
-            icon = `<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.5 1.6-1.5h1.7V3.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.4v2.2H7.9V13h2.7v8h2.9z"></path></svg>`;
-          } else if (url.includes('linkedin.com')) {
-            platform = 'LinkedIn';
-            icon = `<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.94 8.5H3.56V20h3.38V8.5zm.23-3.57c0-1.08-.81-1.93-1.92-1.93-1.12 0-1.93.85-1.93 1.93 0 1.06.79 1.92 1.9 1.92h.03c1.14 0 1.92-.86 1.92-1.92zM20.44 13.08c0-3.45-1.84-5.05-4.3-5.05-1.98 0-2.87 1.1-3.37 1.86V8.5H9.39c.05.92 0 11.5 0 11.5h3.38v-6.42c0-.35.03-.69.13-.94.28-.69.92-1.4 1.99-1.4 1.4 0 1.96 1.05 1.96 2.58V20h3.38v-6.92z"></path></svg>`;
-          } else if (url.includes('youtube.com')) {
-            platform = 'YouTube';
-            actionText = 'Watch';
-            icon = `<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M21.6 7.2a2.94 2.94 0 0 0-2.07-2.08C17.69 4.6 12 4.6 12 4.6s-5.69 0-7.53.52A2.94 2.94 0 0 0 2.4 7.2 30.9 30.9 0 0 0 1.9 12c0 1.63.18 3.23.5 4.8a2.94 2.94 0 0 0 2.07 2.08c1.84.52 7.53.52 7.53.52s5.69 0 7.53-.52a2.94 2.94 0 0 0 2.07-2.08c.32-1.57.5-3.17.5-4.8s-.18-3.23-.5-4.8zM9.7 15.23V8.77L15.4 12 9.7 15.23z"></path></svg>`;
-          }
-
-          // Cycle through your existing border radius classes
-          const borderStyles = [
-            "rounded-[16px_10px_16px_10px]",
-            "rounded-[10px_16px_10px_16px]",
-            "rounded-[16px_10px_22px_10px]",
-            "rounded-[12px_20px_12px_20px]"
-          ];
-          const radiusClass = borderStyles[index % borderStyles.length];
-
-          return `
-            <a class="flex items-center justify-between gap-4 border border-white/15 bg-white/5 px-4 py-4 ${radiusClass} hover:bg-white/10 transition-colors" href="${url}" rel="noreferrer" target="_blank">
-              <span class="flex items-center gap-3">
-                ${icon}
-                <span class="font-body">${platform}</span>
-              </span>
-              <span class="text-xs uppercase tracking-[0.25em]">${actionText}</span>
-            </a>
-          `;
-        }).join('');
+      if (socialsContainer) {
+        const ytIcon = '<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M21.6 7.2a2.94 2.94 0 0 0-2.07-2.08C17.69 4.6 12 4.6 12 4.6s-5.69 0-7.53.52A2.94 2.94 0 0 0 2.4 7.2 30.9 30.9 0 0 0 1.9 12c0 1.63.18 3.23.5 4.8a2.94 2.94 0 0 0 2.07 2.08c1.84.52 7.53.52 7.53.52s5.69 0 7.53-.52a2.94 2.94 0 0 0 2.07-2.08c.32-1.57.5-3.17.5-4.8s-.18-3.23-.5-4.8zM9.7 15.23V8.77L15.4 12 9.7 15.23z"/></svg>';
+        const fbIcon = '<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.5 1.6-1.5h1.7V3.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.4v2.2H7.9V13h2.7v8h2.9z"/></svg>';
+        const ttIcon = '<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.28 8.28 0 0 0 4.84 1.54V6.78a4.85 4.85 0 0 1-1.07-.09z"/></svg>';
+        const igIcon = '<svg aria-hidden="true" class="w-5 h-5" fill="none" viewBox="0 0 24 24"><rect stroke="currentColor" stroke-width="1.8" x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg>';
+        const platforms = [
+          { key: 'youtube',   label: 'YouTube',   actionText: 'Watch',  icon: ytIcon },
+          { key: 'facebook',  label: 'Facebook',  actionText: 'Follow', icon: fbIcon },
+          { key: 'tiktok',    label: 'TikTok',    actionText: 'Follow', icon: ttIcon },
+          { key: 'instagram', label: 'Instagram', actionText: 'Follow', icon: igIcon },
+        ];
+        const borderStyles = [
+          "rounded-[16px_10px_16px_10px]",
+          "rounded-[10px_16px_10px_16px]",
+          "rounded-[16px_10px_22px_10px]",
+          "rounded-[12px_20px_12px_20px]",
+        ];
+        const activeLinks = platforms.filter(p => settings[p.key]);
+        socialsContainer.innerHTML = activeLinks.map((p, i) => `
+          <a class="flex items-center justify-between gap-4 border border-white/15 bg-white/5 px-4 py-4 ${borderStyles[i % borderStyles.length]} hover:bg-white/10 transition-colors" href="${settings[p.key]}" rel="noreferrer" target="_blank">
+            <span class="flex items-center gap-3">${p.icon}<span class="font-body">${p.label}</span></span>
+            <span class="text-xs uppercase tracking-[0.25em]">${p.actionText}</span>
+          </a>
+        `).join('');
       }
     } catch (error) {
       console.error("Failed to fetch site settings:", error);
     }
   }
 
-  // 5. Fetch and Render: On Going Projects
-  async function loadOngoingProjects() {
-    const container = document.getElementById('ongoing-projects-grid');
-    const countText = document.getElementById('ongoing-count-text');
-
-    if (!container) return; 
-
-    try {
-      const projects = await client.fetch('*[_type == "onGoingProjects"] | order(_createdAt asc)');
-
-      if (countText) {
-        const formattedTotal = String(projects.length).padStart(2, '0');
-        countText.innerText = `${formattedTotal} Under Working Projects`;
-      }
-
-      container.innerHTML = projects.map((proj, index) => {
-        const countNumber = String(index + 1).padStart(2, '0');
-        const imageHtml = proj.image 
-          ? `<img alt="${proj.name}" class="w-full h-64 object-cover hover:-0 transition-all duration-500" src="${urlFor(proj.image)}"/>`
-          : `<div class="w-full h-64 bg-surface-container-highest flex items-center justify-center"><p class="text-white/35 font-headline uppercase tracking-widest text-xs">Image Pending</p></div>`;
-
-        return `
-          <article class="border border-white/10 bg-surface overflow-hidden">
-            ${imageHtml}
-            <div class="p-8">
-              <p class="text-primary-container font-headline font-bold uppercase tracking-[0.3em] text-xs mb-3">In Progress ${countNumber}</p>
-              <h3 class="text-white font-headline font-extrabold text-3xl mb-4">${proj.name}</h3>
-              <p class="text-white/70 font-body leading-relaxed">${proj.description}</p>
-            </div>
-          </article>
-        `;
-      }).join('');
-
-    } catch (error) {
-      console.error("Failed to fetch ongoing projects:", error);
-      container.innerHTML = "<p class='text-red-500'>Failed to load ongoing projects.</p>";
-    }
-  }
-
-  // 6. Fetch and Render: Prestigious Clients
-  async function loadPrestigiousClients() {
-    const container = document.getElementById('prestigious-clients-grid');
+  // 5. Fetch and Render: Interiors 818 Sections
+  async function loadInteriors818Sections() {
+    const container = document.getElementById('interiors-818-sections');
     if (!container) return;
-
     try {
-      const clients = await client.fetch('*[_type == "prestigiousClients"] | order(_createdAt asc)');
-
-      const designCycle = [
-        { article: "bg-surface-container-low rounded-[30px_12px_18px_12px]", imgBox: "bg-surface rounded-[22px_10px_18px_10px]", text: "text-white/65" },
-        { article: "bg-primary-container rounded-[16px_32px_16px_20px]", imgBox: "bg-white/10 rounded-[12px_24px_12px_18px]", text: "text-white/80" },
-        { article: "bg-surface-container-low rounded-[24px_12px_28px_12px]", imgBox: "bg-surface rounded-[18px_12px_24px_12px]", text: "text-white/65" }
-      ];
-
-      container.innerHTML = clients.map((clientData, index) => {
-        const style = designCycle[index % designCycle.length];
-        
-        const logoHtml = clientData.image
-          ? `<img alt="${clientData.name} logo" class="w-36 h-16 object-contain" src="${urlFor(clientData.image)}"/>`
-          : `<span class="text-white/30 font-headline uppercase text-xs">No Logo</span>`;
-
+      const sections = await client.fetch('*[_type == "interiors818Section"] | order(order asc, _createdAt asc)');
+      if (!sections || sections.length === 0) {
+        container.innerHTML = '';
+        return;
+      }
+      container.innerHTML = sections.map(section => {
+        const imgs = (section.images && section.images.length > 0)
+          ? section.images.map(img => `
+              <div class="relative overflow-hidden rounded-lg aspect-video bg-surface-container-high border border-white/10">
+                <img alt="${section.heading}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="${urlFor(img)}"/>
+              </div>`).join('')
+          : '';
+        const desc = section.description
+          ? `<p class="text-white/65 font-body leading-relaxed">${section.description}</p>`
+          : '';
         return `
-          <article class="border border-white/10 p-8 ${style.article}">
-            <div class="h-28 border border-white/10 flex items-center justify-center mb-6 ${style.imgBox}">
-              ${logoHtml}
+          <div class="space-y-5 border-t border-white/10 pt-8 first:border-t-0 first:pt-0">
+            <div class="space-y-2">
+              <h3 class="text-white font-headline font-bold text-2xl md:text-3xl">${section.heading}</h3>
+              ${desc}
             </div>
-            <h3 class="text-white font-headline font-bold text-2xl mb-3">${clientData.name}</h3>
-            <p class="${style.text} font-body leading-relaxed">${clientData.description}</p>
-          </article>
-        `;
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">${imgs}</div>
+          </div>`;
       }).join('');
-
     } catch (error) {
-      console.error("Failed to fetch prestigious clients:", error);
-      container.innerHTML = "<p class='text-red-500'>Failed to load clients.</p>";
+      console.error("Failed to fetch Interiors 818 sections:", error);
+      container.innerHTML = '';
     }
   }
 
-  // 7. Execute all functions
+  // 6. Fetch and Render: Dynamic Portfolio Sections (appear after Bahria Enclave)
+  async function loadPortfolioSections() {
+    const container = document.getElementById('dynamic-portfolio-sections');
+    if (!container) return;
+    try {
+      const sections = await client.fetch('*[_type == "portfolioSection"] | order(order asc, _createdAt asc)');
+      if (!sections || sections.length === 0) return;
+      container.innerHTML = sections.map(section => {
+        const imgs = (section.images && section.images.length > 0)
+          ? section.images.map(img => `
+              <div class="relative overflow-hidden rounded-lg aspect-video bg-surface-container-high border border-white/10">
+                <img alt="${section.heading}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="${urlFor(img)}"/>
+              </div>`).join('')
+          : '';
+        const desc = section.description
+          ? `<p class="text-white/60 font-body text-lg mt-2">${section.description}</p>`
+          : '';
+        const imgCount = section.images ? section.images.length + ' Images' : '';
+        return `
+          <article class="border border-white/10 bg-surface p-8 md:p-10">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-8">
+              <div>
+                <h3 class="text-white font-headline font-extrabold text-4xl md:text-5xl">${section.heading}</h3>
+                ${desc}
+              </div>
+              <span class="text-white/40 font-headline text-sm uppercase tracking-[0.25em]">${imgCount}</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">${imgs}</div>
+          </article>`;
+      }).join('');
+    } catch (error) {
+      console.error("Failed to fetch portfolio sections:", error);
+    }
+  }
+
+  // 7. Fetch and Render: Prestigious Clients
+  async function loadPrestigiousClients() {
+  const container = document.getElementById('prestigious-clients-grid');
+  if (!container) return;
+  
+  try {
+    const clients = await client.fetch('*[_type == "prestigiousClients"] | order(_createdAt asc)');
+    const designCycle = [
+      { article: "bg-surface-container-low rounded-[30px_12px_18px_12px]", imgBox: "bg-surface rounded-[22px_10px_18px_10px]", text: "text-white/65" },
+      { article: "bg-primary-container rounded-[16px_32px_16px_20px]", imgBox: "bg-white/10 rounded-[12px_24px_12px_18px]", text: "text-white/80" },
+      { article: "bg-surface-container-low rounded-[24px_12px_28px_12px]", imgBox: "bg-surface rounded-[18px_12px_24px_12px]", text: "text-white/65" }
+    ];
+    
+    container.innerHTML = clients.map((clientData, index) => {
+      const style = designCycle[index % designCycle.length];
+      
+      // 1. Check for Image
+      const logoHtml = clientData.image
+        ? `<img alt="${clientData.name || 'Client'} logo" class="w-36 h-16 object-contain" src="${urlFor(clientData.image)}"/>`
+        : `<span class="text-white/30 font-headline uppercase text-xs">No Logo</span>`;
+        
+      // 2. Check for Name
+      const nameHtml = clientData.name
+        ? `<h3 class="text-white font-headline font-bold text-2xl mb-3">${clientData.name}</h3>`
+        : ``; // Returns nothing if no name
+        
+      // 3. Check for Description
+      const descriptionHtml = clientData.description
+        ? `<p class="${style.text} font-body leading-relaxed">${clientData.description}</p>`
+        : ``; // Returns nothing if no description
+
+      // 4. Return the final assembled article
+      return `
+        <article class="border border-white/10 p-8 ${style.article}">
+          <div class="h-28 border border-white/10 flex items-center justify-center mb-6 ${style.imgBox}">
+            ${logoHtml}
+          </div>
+          ${nameHtml}
+          ${descriptionHtml}
+        </article>`;
+    }).join('');
+    
+  } catch (error) {
+    console.error("Failed to fetch prestigious clients:", error);
+    container.innerHTML = "<p class='text-red-500'>Failed to load clients.</p>";
+  }
+}
+
+  // 8. Execute all functions
   loadSiteSettings();
-  loadOngoingProjects();
+  loadInteriors818Sections();
+  loadPortfolioSections();
   loadPrestigiousClients();
 </script>
 
